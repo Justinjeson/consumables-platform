@@ -1,0 +1,902 @@
+{
+  "at": "2026-10-15T07:23:57.340Z",
+  "checks": [
+    "M01: readable initial node, zoom/reset/fit, drag, wheel, expand and Escape restore",
+    "16 page overview diagrams and 79 function diagrams: readable text, complete labels, no clipping",
+    "PRD: all 10 mindmap/architecture/business diagrams use readable viewers",
+    "Admin: expanded graph closes without closing underlying requirements sidebar",
+    "390px viewport: controls and expanded graph stay inside screen",
+    "No browser runtime errors"
+  ],
+  "measurements": [
+    {
+      "title": "选购 页面流程总图",
+      "scale": 1,
+      "minFont": 13.999940248565967,
+      "svgWidth": 3174.96875,
+      "viewportWidth": 562,
+      "scrollWidth": 3223
+    },
+    {
+      "title": "选购 页面流程总图",
+      "scale": 1,
+      "minFont": 13.999940248565967,
+      "svgWidth": 3174.96875,
+      "viewportWidth": 562,
+      "scrollWidth": 3223
+    },
+    {
+      "title": "选购 页面流程总图",
+      "scale": 1,
+      "minFont": 13.999940248565967,
+      "svgWidth": 3174.96875,
+      "viewportWidth": 1432,
+      "scrollWidth": 3223
+    },
+    {
+      "title": "页面流程总图",
+      "scale": 1,
+      "minFont": 13.999940248565967,
+      "svgWidth": 3174.96875,
+      "viewportWidth": 1179,
+      "scrollWidth": 3223
+    },
+    {
+      "title": "切换取货点流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "搜索与分类流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "加入、增减商品流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "加入动画与角标流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "打开商品流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "页面流程总图",
+      "scale": 1,
+      "minFont": 13.99993920233463,
+      "svgWidth": 3177.546875,
+      "viewportWidth": 1179,
+      "scrollWidth": 3226
+    },
+    {
+      "title": "图片轮播与手势流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "详情购物车入口流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "数量调整流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "加入购物车流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "立即购买流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "页面流程总图",
+      "scale": 1,
+      "minFont": 13.99993920233463,
+      "svgWidth": 2871.3125,
+      "viewportWidth": 1179,
+      "scrollWidth": 2919
+    },
+    {
+      "title": "商品跳转详情流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "勾选与全选流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "数量与删除流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "价格变化确认流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "结算流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "页面流程总图",
+      "scale": 1,
+      "minFont": 13.999984914427088,
+      "svgWidth": 2416.765625,
+      "viewportWidth": 1179,
+      "scrollWidth": 2465
+    },
+    {
+      "title": "联系人与备注流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "切换点位流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "提交订单流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "返回流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "页面流程总图",
+      "scale": 1,
+      "minFont": 13.99993920233463,
+      "svgWidth": 2307.34375,
+      "viewportWidth": 1179,
+      "scrollWidth": 2355
+    },
+    {
+      "title": "登录与列表流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "状态筛选流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "查看详情流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "列表确认取货流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "页面流程总图",
+      "scale": 1,
+      "minFont": 13.999940248565967,
+      "svgWidth": 5591.875,
+      "viewportWidth": 1179,
+      "scrollWidth": 5640
+    },
+    {
+      "title": "去支付与收银台流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "取消/支付失败流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "支付未知与查询流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "取消与超时流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "支付账单与退款账单流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "申请整单退款流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "退款进度流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "取货凭证流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "确认取货流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "页面流程总图",
+      "scale": 1,
+      "minFont": 13.999968655967903,
+      "svgWidth": 2326.328125,
+      "viewportWidth": 1179,
+      "scrollWidth": 2374
+    },
+    {
+      "title": "微信授权登录流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "手机号绑定流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "账单列表流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "协议阅读与退出流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "页面流程总图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 1043,
+      "viewportWidth": 1179,
+      "scrollWidth": 1179
+    },
+    {
+      "title": "登录流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "会话与路由保护流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "页面流程总图",
+      "scale": 1,
+      "minFont": 13.999875641224934,
+      "svgWidth": 3623.828125,
+      "viewportWidth": 1179,
+      "scrollWidth": 3672
+    },
+    {
+      "title": "列表筛选流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "上传与裁剪流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "新增与编辑流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "上下架流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "商品多图排序与保存流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "组合查询与分页流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "页面流程总图",
+      "scale": 1,
+      "minFont": 13.99993920233463,
+      "svgWidth": 3726.25,
+      "viewportWidth": 1179,
+      "scrollWidth": 3774
+    },
+    {
+      "title": "点位与明细流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "补货流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "校正流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "登记短缺流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "库存盘亏处理向导流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "组合查询与分页流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "页面流程总图",
+      "scale": 1,
+      "minFont": 13.999940248565967,
+      "svgWidth": 4383.796875,
+      "viewportWidth": 1179,
+      "scrollWidth": 4432
+    },
+    {
+      "title": "查询与状态详情流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "凭证查询流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "确认核销流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "退款审核流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "退款自动结果与异常恢复流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "运营整单退款流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "安全关闭未付款订单流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "页面流程总图",
+      "scale": 1,
+      "minFont": 13.99993920233463,
+      "svgWidth": 2737.125,
+      "viewportWidth": 1179,
+      "scrollWidth": 2785
+    },
+    {
+      "title": "统计和流水查询流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "流水与导出流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "导入微信账单流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "逐项比对和导出流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "页面流程总图",
+      "scale": 1,
+      "minFont": 13.999968096476255,
+      "svgWidth": 2340.296875,
+      "viewportWidth": 1179,
+      "scrollWidth": 2388
+    },
+    {
+      "title": "新增与编辑流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "暂停/恢复接单流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "新点可售闭环流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "组合查询与分页流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "页面流程总图",
+      "scale": 1,
+      "minFont": 13.99989995497974,
+      "svgWidth": 3511.625,
+      "viewportWidth": 1179,
+      "scrollWidth": 3560
+    },
+    {
+      "title": "新增账号流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "编辑账号与范围流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "停用与启用流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "头像、改密与退出流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "重置密码流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "组合查询与分页流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "页面流程总图",
+      "scale": 1,
+      "minFont": 13.999951250426559,
+      "svgWidth": 2991.46875,
+      "viewportWidth": 1179,
+      "scrollWidth": 3039
+    },
+    {
+      "title": "查询角色流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "新增角色流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "修改角色与即时生效流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "删除角色流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "组合查询与分页流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "页面流程总图",
+      "scale": 1,
+      "minFont": 13.999940248565967,
+      "svgWidth": 1813,
+      "viewportWidth": 1179,
+      "scrollWidth": 1861
+    },
+    {
+      "title": "筛选操作记录流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "查看前后变化流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "导出日志流程图",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 840,
+      "viewportWidth": 1137,
+      "scrollWidth": 1137
+    },
+    {
+      "title": "15.1 产品模块思维导图",
+      "scale": 1,
+      "minFont": 13.999843043963764,
+      "svgWidth": 1355.578125,
+      "viewportWidth": 1179,
+      "scrollWidth": 1404
+    },
+    {
+      "title": "15.3 系统分层与依赖方向",
+      "scale": 1,
+      "minFont": 13.999952372762511,
+      "svgWidth": 1216.140625,
+      "viewportWidth": 1179,
+      "scrollWidth": 1264
+    },
+    {
+      "title": "16.1 用户正常购买总流程",
+      "scale": 1,
+      "minFont": 13.999829400497841,
+      "svgWidth": 1175.375,
+      "viewportWidth": 1179,
+      "scrollWidth": 1223
+    },
+    {
+      "title": "16.2 下单与库存占用流程",
+      "scale": 1,
+      "minFont": 13.999865491963146,
+      "svgWidth": 813.140625,
+      "viewportWidth": 1179,
+      "scrollWidth": 1179
+    },
+    {
+      "title": "16.3 支付、关单与回调流程",
+      "scale": 1,
+      "minFont": 13.999976782791405,
+      "svgWidth": 1570.3125,
+      "viewportWidth": 1179,
+      "scrollWidth": 1618
+    },
+    {
+      "title": "16.4 取货码与核销流程",
+      "scale": 1,
+      "minFont": 13.999844183748365,
+      "svgWidth": 1111.40625,
+      "viewportWidth": 1179,
+      "scrollWidth": 1179
+    },
+    {
+      "title": "16.5 用户退款与管理员审核流程",
+      "scale": 1,
+      "minFont": 13.999835201054713,
+      "svgWidth": 884.90625,
+      "viewportWidth": 1179,
+      "scrollWidth": 1179
+    },
+    {
+      "title": "16.6 缺货登记与处置流程",
+      "scale": 1,
+      "minFont": 14,
+      "svgWidth": 969.5,
+      "viewportWidth": 1179,
+      "scrollWidth": 1179
+    },
+    {
+      "title": "16.7 统计与微信对账流程",
+      "scale": 1,
+      "minFont": 13.99981788144082,
+      "svgWidth": 1050.984375,
+      "viewportWidth": 1179,
+      "scrollWidth": 1179
+    },
+    {
+      "title": "16.8 权限与越权拦截流程",
+      "scale": 1,
+      "minFont": 13.999908679968952,
+      "svgWidth": 823.640625,
+      "viewportWidth": 1179,
+      "scrollWidth": 1179
+    },
+    {
+      "title": "订单管理 页面流程总图",
+      "scale": 1,
+      "minFont": 13.999940248565967,
+      "svgWidth": 4383.796875,
+      "viewportWidth": 562,
+      "scrollWidth": 4432
+    },
+    {
+      "title": "选购 页面流程总图",
+      "scale": 1,
+      "minFont": 13.999940248565967,
+      "svgWidth": 3174.96875,
+      "viewportWidth": 304,
+      "scrollWidth": 3223
+    },
+    {
+      "title": "选购 页面流程总图",
+      "scale": 1,
+      "minFont": 13.999940248565967,
+      "svgWidth": 3174.96875,
+      "viewportWidth": 354,
+      "scrollWidth": 3223
+    }
+  ],
+  "errors": []
+}

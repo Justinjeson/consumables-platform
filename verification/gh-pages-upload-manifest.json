@@ -1,0 +1,798 @@
+[
+  {
+    "path": "assets/abnfDiagram-VCTEODGH-ciZl54ix.js",
+    "size": 1774
+  },
+  {
+    "path": "assets/arc-D_g_xS6v.js",
+    "size": 3434
+  },
+  {
+    "path": "assets/architectureDiagram-5GKGNRK7-BFpJDbJf.js",
+    "size": 151979
+  },
+  {
+    "path": "assets/blockDiagram-I7D4REHJ-B6lXJ-8r.js",
+    "size": 43096
+  },
+  {
+    "path": "assets/c4Diagram-7LVT6UL2-DiLqIvKX.js",
+    "size": 65521
+  },
+  {
+    "path": "assets/channel-DdUTcH0a.js",
+    "size": 108
+  },
+  {
+    "path": "assets/chunk-2Q5K7J3B-DpbdDnhG.js",
+    "size": 186
+  },
+  {
+    "path": "assets/chunk-5VM5RSS4-DQjS66o2.js",
+    "size": 359
+  },
+  {
+    "path": "assets/chunk-F27PBJKO-CjZ1XNjv.js",
+    "size": 1876
+  },
+  {
+    "path": "assets/chunk-IMKFNOWR-CdHZ2ti8.js",
+    "size": 38572
+  },
+  {
+    "path": "assets/chunk-JWPE2WC7-CbsuVVio.js",
+    "size": 290
+  },
+  {
+    "path": "assets/chunk-POPQ4Y6H-iJwqmsoR.js",
+    "size": 525
+  },
+  {
+    "path": "assets/chunk-SVP7TREG-C6HBF2m1.js",
+    "size": 15748
+  },
+  {
+    "path": "assets/chunk-TICWLB2K-BD8Bd9t0.js",
+    "size": 49293
+  },
+  {
+    "path": "assets/chunk-XXDRQBXY-4o77vLwl.js",
+    "size": 223
+  },
+  {
+    "path": "assets/classDiagram-v2-VYDZK3BY-DQfWeVSk.js",
+    "size": 432
+  },
+  {
+    "path": "assets/classDiagram-ZZMXUADV-DQfWeVSk.js",
+    "size": 432
+  },
+  {
+    "path": "assets/cose-bilkent-JH36ORCC-CQ3XvSEj.js",
+    "size": 81678
+  },
+  {
+    "path": "assets/cynefin-OW5HDTMX-D0Rs_RWm.js",
+    "size": 690856
+  },
+  {
+    "path": "assets/cynefinDiagram-5FMLGOSQ-C9vS7Ox-.js",
+    "size": 10062
+  },
+  {
+    "path": "assets/cytoscape.esm-BLAcgzS2.js",
+    "size": 443963
+  },
+  {
+    "path": "assets/dagre-GXQ25YYZ-BhlRRe6f.js",
+    "size": 11100
+  },
+  {
+    "path": "assets/defaultLocale-DX6XiGOO.js",
+    "size": 4688
+  },
+  {
+    "path": "assets/diagram-S7CK7UJ4-BAbNkIM5.js",
+    "size": 8317
+  },
+  {
+    "path": "assets/diagram-UQ7AKVKN-DGKH429L.js",
+    "size": 6192
+  },
+  {
+    "path": "assets/diagram-VSXAHHWV-CKX63-IZ.js",
+    "size": 10783
+  },
+  {
+    "path": "assets/diagram-VX7I27RA-B-7ldOLt.js",
+    "size": 16036
+  },
+  {
+    "path": "assets/diagram-Z3DM3KII-DWPazZma.js",
+    "size": 4209
+  },
+  {
+    "path": "assets/ebnfDiagram-PWID7BFC-Dt0DIZ2G.js",
+    "size": 1970
+  },
+  {
+    "path": "assets/erDiagram-RLTQ6QDP-DMy9f6ek.js",
+    "size": 30893
+  },
+  {
+    "path": "assets/flowDiagram-HODETNUW-CXEsW_AT.js",
+    "size": 62605
+  },
+  {
+    "path": "assets/ganttDiagram-EL5Y4UJY-BVdz6Bml.js",
+    "size": 69656
+  },
+  {
+    "path": "assets/gitGraphDiagram-WWUBYQGX-_arVv5Dz.js",
+    "size": 29900
+  },
+  {
+    "path": "assets/index-C79qNjrs.js",
+    "size": 1165107
+  },
+  {
+    "path": "assets/index-D_ITATfM.css",
+    "size": 119192
+  },
+  {
+    "path": "assets/infoDiagram-27XIBGKW-Bv7jIAW1.js",
+    "size": 552
+  },
+  {
+    "path": "assets/init-Gi6I4Gst.js",
+    "size": 147
+  },
+  {
+    "path": "assets/ishikawaDiagram-5VMMS53U-AzvQRDle.js",
+    "size": 17531
+  },
+  {
+    "path": "assets/journeyDiagram-3NMN7TZE-Ck2ZbpaH.js",
+    "size": 23536
+  },
+  {
+    "path": "assets/kanban-definition-UXKFOSKX-BVf6EbDQ.js",
+    "size": 20662
+  },
+  {
+    "path": "assets/katex-C5jXJg4s.js",
+    "size": 261329
+  },
+  {
+    "path": "assets/layout-B9Cp8VDE.js",
+    "size": 35429
+  },
+  {
+    "path": "assets/linear-DW1290MR.js",
+    "size": 5654
+  },
+  {
+    "path": "assets/mindmap-definition-YA3MSWOX-FrrR3SRy.js",
+    "size": 23325
+  },
+  {
+    "path": "assets/ordinal-Cboi1Yqb.js",
+    "size": 1189
+  },
+  {
+    "path": "assets/pegDiagram-XKGWAZYB-BmLOTWRc.js",
+    "size": 1921
+  },
+  {
+    "path": "assets/pieDiagram-E7YTZNPT-yU23CET-.js",
+    "size": 6318
+  },
+  {
+    "path": "assets/quadrantDiagram-AXDQQJYC-DbHNAJj7.js",
+    "size": 34458
+  },
+  {
+    "path": "assets/railroadDiagram-O6MQD6OU-DtRXgG6r.js",
+    "size": 1571
+  },
+  {
+    "path": "assets/requirementDiagram-BXWQKSXE-C0Feng-E.js",
+    "size": 31171
+  },
+  {
+    "path": "assets/sankeyDiagram-P5KCCOFB-DnZ7cbGA.js",
+    "size": 23355
+  },
+  {
+    "path": "assets/sequenceDiagram-WJ2MYXX4-WjhFST7k.js",
+    "size": 117411
+  },
+  {
+    "path": "assets/sizeCapture-INFHLROL-B0iESTn9.js",
+    "size": 963
+  },
+  {
+    "path": "assets/stateDiagram-D77RDMKH-yQNCCd1q.js",
+    "size": 10326
+  },
+  {
+    "path": "assets/stateDiagram-v2-MP3YSRHH-Aff2BpwK.js",
+    "size": 393
+  },
+  {
+    "path": "assets/swimlanes-42K2YHIH-2vqrBEMb.js",
+    "size": 117082
+  },
+  {
+    "path": "assets/swimlanesDiagram-VR7AAH4N-CITC5LxT.js",
+    "size": 513
+  },
+  {
+    "path": "assets/timeline-definition-24CTP7MA-D04X3KWc.js",
+    "size": 31309
+  },
+  {
+    "path": "assets/vennDiagram-4TSXK5OY-CFSA4fbG.js",
+    "size": 42334
+  },
+  {
+    "path": "assets/wardleyDiagram-VM6X3IG4-B4FDFgTT.js",
+    "size": 26061
+  },
+  {
+    "path": "assets/xychartDiagram-S5SC5T6Z-BiqymHbX.js",
+    "size": 44474
+  },
+  {
+    "path": "docs/interaction-visuals/B01-1-登录.png",
+    "size": 28717
+  },
+  {
+    "path": "docs/interaction-visuals/B01-2-会话与路由保护.png",
+    "size": 28279
+  },
+  {
+    "path": "docs/interaction-visuals/B02-1-列表筛选.png",
+    "size": 77277
+  },
+  {
+    "path": "docs/interaction-visuals/B02-2-上传与裁剪.png",
+    "size": 184968
+  },
+  {
+    "path": "docs/interaction-visuals/B02-3-新增与编辑.png",
+    "size": 76408
+  },
+  {
+    "path": "docs/interaction-visuals/B02-4-上下架.png",
+    "size": 76517
+  },
+  {
+    "path": "docs/interaction-visuals/B02-5-商品多图排序与保存.png",
+    "size": 278328
+  },
+  {
+    "path": "docs/interaction-visuals/B02-6-组合查询与分页.png",
+    "size": 75225
+  },
+  {
+    "path": "docs/interaction-visuals/B03-1-点位与明细.png",
+    "size": 109660
+  },
+  {
+    "path": "docs/interaction-visuals/B03-2-补货.png",
+    "size": 66506
+  },
+  {
+    "path": "docs/interaction-visuals/B03-3-校正.png",
+    "size": 110561
+  },
+  {
+    "path": "docs/interaction-visuals/B03-4-登记短缺.png",
+    "size": 109893
+  },
+  {
+    "path": "docs/interaction-visuals/B03-5-库存盘亏处理向导.png",
+    "size": 219160
+  },
+  {
+    "path": "docs/interaction-visuals/B03-6-组合查询与分页.png",
+    "size": 69856
+  },
+  {
+    "path": "docs/interaction-visuals/B04-1-查询与状态详情.png",
+    "size": 74084
+  },
+  {
+    "path": "docs/interaction-visuals/B04-2-凭证查询.png",
+    "size": 74786
+  },
+  {
+    "path": "docs/interaction-visuals/B04-3-确认核销.png",
+    "size": 244772
+  },
+  {
+    "path": "docs/interaction-visuals/B04-4-退款审核.png",
+    "size": 109311
+  },
+  {
+    "path": "docs/interaction-visuals/B04-5-退款自动结果与异常恢复.png",
+    "size": 240130
+  },
+  {
+    "path": "docs/interaction-visuals/B04-6-运营整单退款.png",
+    "size": 235613
+  },
+  {
+    "path": "docs/interaction-visuals/B04-7-安全关闭未付款订单.png",
+    "size": 233572
+  },
+  {
+    "path": "docs/interaction-visuals/B05-1-统计和流水查询.png",
+    "size": 175555
+  },
+  {
+    "path": "docs/interaction-visuals/B05-2-流水与导出.png",
+    "size": 175216
+  },
+  {
+    "path": "docs/interaction-visuals/B05-3-导入微信账单.png",
+    "size": 300017
+  },
+  {
+    "path": "docs/interaction-visuals/B05-4-逐项比对和导出.png",
+    "size": 304879
+  },
+  {
+    "path": "docs/interaction-visuals/B06-1-新增与编辑.png",
+    "size": 80493
+  },
+  {
+    "path": "docs/interaction-visuals/B06-2-暂停-恢复接单.png",
+    "size": 81816
+  },
+  {
+    "path": "docs/interaction-visuals/B06-3-新点可售闭环.png",
+    "size": 80372
+  },
+  {
+    "path": "docs/interaction-visuals/B06-4-组合查询与分页.png",
+    "size": 80946
+  },
+  {
+    "path": "docs/interaction-visuals/B07-1-新增账号.png",
+    "size": 43806
+  },
+  {
+    "path": "docs/interaction-visuals/B07-2-编辑账号.png",
+    "size": 44813
+  },
+  {
+    "path": "docs/interaction-visuals/B07-2-编辑账号与范围.png",
+    "size": 104117
+  },
+  {
+    "path": "docs/interaction-visuals/B07-3-停用与启用.png",
+    "size": 45082
+  },
+  {
+    "path": "docs/interaction-visuals/B07-4-头像-改密与退出.png",
+    "size": 50107
+  },
+  {
+    "path": "docs/interaction-visuals/B07-5-重置密码.png",
+    "size": 44510
+  },
+  {
+    "path": "docs/interaction-visuals/B07-6-组合查询与分页.png",
+    "size": 43763
+  },
+  {
+    "path": "docs/interaction-visuals/B08-1-查询角色.png",
+    "size": 46054
+  },
+  {
+    "path": "docs/interaction-visuals/B08-2-新增角色.png",
+    "size": 45657
+  },
+  {
+    "path": "docs/interaction-visuals/B08-3-修改角色与即时生效.png",
+    "size": 46669
+  },
+  {
+    "path": "docs/interaction-visuals/B08-4-删除角色.png",
+    "size": 46657
+  },
+  {
+    "path": "docs/interaction-visuals/B08-5-组合查询与分页.png",
+    "size": 45978
+  },
+  {
+    "path": "docs/interaction-visuals/B09-1-筛选操作记录.png",
+    "size": 179211
+  },
+  {
+    "path": "docs/interaction-visuals/B09-2-查看前后变化.png",
+    "size": 179156
+  },
+  {
+    "path": "docs/interaction-visuals/B09-3-导出日志.png",
+    "size": 178723
+  },
+  {
+    "path": "docs/interaction-visuals/M01-1-切换取货点.png",
+    "size": 59916
+  },
+  {
+    "path": "docs/interaction-visuals/M01-2-搜索与分类.png",
+    "size": 59159
+  },
+  {
+    "path": "docs/interaction-visuals/M01-3-加入-增减商品.png",
+    "size": 57972
+  },
+  {
+    "path": "docs/interaction-visuals/M01-4-加入动画与角标.png",
+    "size": 58260
+  },
+  {
+    "path": "docs/interaction-visuals/M01-5-打开商品.png",
+    "size": 59308
+  },
+  {
+    "path": "docs/interaction-visuals/M02-1-图片轮播与手势.png",
+    "size": 38597
+  },
+  {
+    "path": "docs/interaction-visuals/M02-2-详情购物车入口.png",
+    "size": 42693
+  },
+  {
+    "path": "docs/interaction-visuals/M02-3-数量调整.png",
+    "size": 42154
+  },
+  {
+    "path": "docs/interaction-visuals/M02-4-加入购物车.png",
+    "size": 42535
+  },
+  {
+    "path": "docs/interaction-visuals/M02-5-立即购买.png",
+    "size": 42193
+  },
+  {
+    "path": "docs/interaction-visuals/M03-1-商品跳转详情.png",
+    "size": 48561
+  },
+  {
+    "path": "docs/interaction-visuals/M03-2-勾选与全选.png",
+    "size": 47569
+  },
+  {
+    "path": "docs/interaction-visuals/M03-3-数量与删除.png",
+    "size": 47872
+  },
+  {
+    "path": "docs/interaction-visuals/M03-4-价格变化确认.png",
+    "size": 49567
+  },
+  {
+    "path": "docs/interaction-visuals/M03-5-结算.png",
+    "size": 50129
+  },
+  {
+    "path": "docs/interaction-visuals/M04-1-联系人与备注.png",
+    "size": 47247
+  },
+  {
+    "path": "docs/interaction-visuals/M04-2-切换点位.png",
+    "size": 48142
+  },
+  {
+    "path": "docs/interaction-visuals/M04-3-提交订单.png",
+    "size": 46968
+  },
+  {
+    "path": "docs/interaction-visuals/M04-4-返回.png",
+    "size": 46704
+  },
+  {
+    "path": "docs/interaction-visuals/M05-1-登录与列表.png",
+    "size": 47051
+  },
+  {
+    "path": "docs/interaction-visuals/M05-2-状态筛选.png",
+    "size": 45661
+  },
+  {
+    "path": "docs/interaction-visuals/M05-3-查看详情-取货凭证.png",
+    "size": 46656
+  },
+  {
+    "path": "docs/interaction-visuals/M05-3-查看详情.png",
+    "size": 49200
+  },
+  {
+    "path": "docs/interaction-visuals/M05-4-列表确认取货.png",
+    "size": 50304
+  },
+  {
+    "path": "docs/interaction-visuals/M05-4-确认取货.png",
+    "size": 48810
+  },
+  {
+    "path": "docs/interaction-visuals/M06-1-去支付与收银台.png",
+    "size": 38309
+  },
+  {
+    "path": "docs/interaction-visuals/M06-2-取消-支付失败.png",
+    "size": 37450
+  },
+  {
+    "path": "docs/interaction-visuals/M06-3-支付未知与查询.png",
+    "size": 55755
+  },
+  {
+    "path": "docs/interaction-visuals/M06-4-取消与超时.png",
+    "size": 38684
+  },
+  {
+    "path": "docs/interaction-visuals/M06-5-支付账单与退款账单.png",
+    "size": 62921
+  },
+  {
+    "path": "docs/interaction-visuals/M06-6-申请整单退款.png",
+    "size": 83923
+  },
+  {
+    "path": "docs/interaction-visuals/M06-7-退款进度.png",
+    "size": 56371
+  },
+  {
+    "path": "docs/interaction-visuals/M06-8-取货凭证.png",
+    "size": 55319
+  },
+  {
+    "path": "docs/interaction-visuals/M06-9-确认取货.png",
+    "size": 53201
+  },
+  {
+    "path": "docs/interaction-visuals/M07-1-微信授权登录.png",
+    "size": 31693
+  },
+  {
+    "path": "docs/interaction-visuals/M07-2-手机号授权.png",
+    "size": 47776
+  },
+  {
+    "path": "docs/interaction-visuals/M07-2-手机号绑定.png",
+    "size": 35205
+  },
+  {
+    "path": "docs/interaction-visuals/M07-3-账单列表.png",
+    "size": 35266
+  },
+  {
+    "path": "docs/interaction-visuals/M07-4-协议阅读与退出.png",
+    "size": 31918
+  },
+  {
+    "path": "docs/prd-references/backend-detail-reference.png",
+    "size": 1551288
+  },
+  {
+    "path": "docs/prd-references/backend-list-reference.png",
+    "size": 3086488
+  },
+  {
+    "path": "docs/PRD_v1.1.md",
+    "size": 55843
+  },
+  {
+    "path": "docs/后台管理端PRD_1029.html",
+    "size": 47750
+  },
+  {
+    "path": "docs/后台管理端PRD_1029.md",
+    "size": 30176
+  },
+  {
+    "path": "docs/耗材交易系统PRD.html",
+    "size": 74291
+  },
+  {
+    "path": "docs/耗材交易系统PRD.md",
+    "size": 62830
+  },
+  {
+    "path": "index.html",
+    "size": 509
+  },
+  {
+    "path": "media/p1-1.svg",
+    "size": 977
+  },
+  {
+    "path": "media/p1-2.svg",
+    "size": 1158
+  },
+  {
+    "path": "media/p1-3.svg",
+    "size": 977
+  },
+  {
+    "path": "media/p1-4.svg",
+    "size": 1394
+  },
+  {
+    "path": "media/p1-5.svg",
+    "size": 1267
+  },
+  {
+    "path": "media/p2-1.svg",
+    "size": 1025
+  },
+  {
+    "path": "media/p2-2.svg",
+    "size": 1212
+  },
+  {
+    "path": "media/p2-3.svg",
+    "size": 1025
+  },
+  {
+    "path": "media/p2-4.svg",
+    "size": 1487
+  },
+  {
+    "path": "media/p2-5.svg",
+    "size": 1321
+  },
+  {
+    "path": "media/p3-1.svg",
+    "size": 1012
+  },
+  {
+    "path": "media/p3-2.svg",
+    "size": 1191
+  },
+  {
+    "path": "media/p3-3.svg",
+    "size": 1012
+  },
+  {
+    "path": "media/p3-4.svg",
+    "size": 1470
+  },
+  {
+    "path": "media/p3-5.svg",
+    "size": 1300
+  },
+  {
+    "path": "media/p4-1.svg",
+    "size": 999
+  },
+  {
+    "path": "media/p4-2.svg",
+    "size": 1174
+  },
+  {
+    "path": "media/p4-3.svg",
+    "size": 999
+  },
+  {
+    "path": "media/p4-4.svg",
+    "size": 1438
+  },
+  {
+    "path": "media/p4-5.svg",
+    "size": 1283
+  },
+  {
+    "path": "media/p5-1.svg",
+    "size": 1050
+  },
+  {
+    "path": "media/p5-2.svg",
+    "size": 1235
+  },
+  {
+    "path": "media/p5-3.svg",
+    "size": 1050
+  },
+  {
+    "path": "media/p5-4.svg",
+    "size": 1540
+  },
+  {
+    "path": "media/p5-5.svg",
+    "size": 1344
+  },
+  {
+    "path": "media/p6-1.svg",
+    "size": 977
+  },
+  {
+    "path": "media/p6-2.svg",
+    "size": 1158
+  },
+  {
+    "path": "media/p6-3.svg",
+    "size": 977
+  },
+  {
+    "path": "media/p6-4.svg",
+    "size": 1394
+  },
+  {
+    "path": "media/p6-5.svg",
+    "size": 1267
+  },
+  {
+    "path": "prototype-export/B01.html",
+    "size": 169276
+  },
+  {
+    "path": "prototype-export/B02.html",
+    "size": 1261041
+  },
+  {
+    "path": "prototype-export/B03.html",
+    "size": 573404
+  },
+  {
+    "path": "prototype-export/B04.html",
+    "size": 1155174
+  },
+  {
+    "path": "prototype-export/B07.html",
+    "size": 713544
+  },
+  {
+    "path": "prototype-export/B08.html",
+    "size": 540501
+  },
+  {
+    "path": "prototype-export/B10.html",
+    "size": 385170
+  },
+  {
+    "path": "prototype-export/index.html",
+    "size": 11313
+  },
+  {
+    "path": "prototype-export/M01.html",
+    "size": 374221
+  },
+  {
+    "path": "prototype-export/M02.html",
+    "size": 136381
+  },
+  {
+    "path": "prototype-export/M03.html",
+    "size": 320202
+  },
+  {
+    "path": "prototype-export/M04.html",
+    "size": 221168
+  },
+  {
+    "path": "prototype-export/M05.html",
+    "size": 391084
+  },
+  {
+    "path": "prototype-export/M06.html",
+    "size": 682332
+  },
+  {
+    "path": "prototype-export/M07.html",
+    "size": 596528
+  },
+  {
+    "path": "prototype-export/manifest.json",
+    "size": 15690
+  },
+  {
+    "path": "prototype-export/README.md",
+    "size": 1211
+  }
+]

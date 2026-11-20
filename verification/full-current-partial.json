@@ -1,0 +1,41 @@
+{
+  "at": "2026-10-15T05:48:47.252Z",
+  "checks": [
+    "全部订单状态逐个打开详情，状态与专属信息、可用按钮一致；已取消无付款账单",
+    "订单查询空态、翻页、筛选回首页、日期跨度一年校验",
+    "自定义角色新增/编辑/父子复选/关联删除限制；账号菜单隔离；旧窗口权限即时收回",
+    "商品五图排序/删除/上传裁剪/保存/取消保持数据；1:1裁剪输出",
+    "日志查询、前后值弹窗、图片摘要脱敏、导出反馈",
+    "微信对账两侧明确金额/订单/类型，差异导出与历史切换有效",
+    "全部八个后台业务模块有查询、分页、可收起需求侧栏",
+    "六图轮播4秒切换、横向手动后全条满且停止，数量变更不重启，重进恢复",
+    "加购数量与角标同步；1512/2048/390宽度无外溢且结算条在手机内固定",
+    "扫码枪输入入口可见；核对确认后完成，错误凭证无确认按钮"
+  ],
+  "clicks": [
+    "new-role",
+    "save-role",
+    "edit-role",
+    "new-account",
+    "save-account",
+    "delete-role",
+    "edit-product",
+    "delete-gallery",
+    "save-product",
+    "apply-crop",
+    "audit-detail",
+    "export-audit",
+    "import-bill",
+    "bill-fixture",
+    "confirm-bill",
+    "export-reconcile",
+    "toggle-req",
+    "close-req",
+    "back",
+    "confirm-pickup",
+    "scan",
+    "review-reject"
+  ],
+  "error": "TimeoutError: locator.innerText: Timeout 7000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.dialog .error')\u001b[22m\n",
+  "errors": []
+}

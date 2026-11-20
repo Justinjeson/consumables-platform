@@ -1,0 +1,21 @@
+import { chromium } from 'file:///C:/Users/QHYS0196/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright/index.mjs';
+const browser = await chromium.launch({headless:true,channel:'msedge'});
+const page = await browser.newPage({viewport:{width:1440,height:1000}});
+const errors=[]; const failed=[];
+page.on('console',m=>{if(m.type()==='error')errors.push(m.text())});
+page.on('pageerror',e=>errors.push(e.message));
+page.on('requestfailed',r=>failed.push({url:r.url(),error:r.failure()?.errorText}));
+const u='https://justinjeson.github.io/consumables-platform/?v='+Date.now();
+await page.goto(u,{waitUntil:'networkidle',timeout:60000});
+await page.locator('[data-view=admin]').click();
+if(await page.locator('.login-card').count()){await page.locator('[name=login]').fill('admin');await page.locator('[name=password]').fill('prototype');await page.locator('.login-card button[type=submit]').click();}
+await page.locator('.admin-nav [data-page=B07]').click();
+await page.locator('[data-action=new-account]').click();
+const dialog=await page.locator('.dialog').innerText();
+await page.screenshot({path:'verification/p0-public-account-new-20261119.png',fullPage:true});
+await page.locator('.dialog [data-action=close-modal]').last().click();
+await page.locator('.admin-nav [data-page=B08]').click();
+const role=await page.locator('.role-permission-page').count();
+await page.screenshot({path:'verification/p0-public-role-permissions-20261119.png',fullPage:true});
+console.log(JSON.stringify({title:await page.title(),accountHasNew:dialog.includes('新增运营账号'),accountHasPhone:dialog.includes('手机号'),accountHasRole:await page.locator('.account-role-choice').count(),rolePage:role,errors,failed},null,2));
+await browser.close();

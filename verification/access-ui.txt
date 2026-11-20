@@ -1,0 +1,17 @@
+const actionPermissions={
+ 'open-order':'B04','scan':'B04.pickup','verify':'B04.pickup','lookup-code':'B04.pickup','confirm-pickup':'B04.pickup',
+ 'review':'B04.review','review-approve':'B04.review','review-reject':'B04.review','admin-refund':'B04.refund','admin-pay-query':'B04.query','admin-query-result':'B04.query','admin-close':'B04.close','admin-close-confirm':'B04.close',
+ 'new-product':'B02.create','edit-product':'B02.update','toggle-product':'B02.toggle',
+ 'stock-add':'B03.add','shortage':'B03.short','stock-correct':'B03.correct','stock-followup':'B03','stock-detail':'B03','save-shortage-confirm':'B03.short',
+ 'new-point':'B06.create','edit-point':'B06.update','toggle-point':'B06.toggle',
+ 'new-account':'B07.create','edit-account':'B07.update','toggle-account':'B07.toggle',
+ 'new-role':'B08.create','edit-role':'B08.update','view-role':'B08','delete-role':'B08.delete','delete-role-confirm':'B08.delete',
+ 'audit-detail':'B09','export-audit':'B09.export','export':'B05.export','export-reconcile':'B05.export','download-bill':'B05.export','import-bill':'B05.import','confirm-bill':'B05.import'
+};
+function actionPermission(action){if(action==='save-product')return ui.product?'B02.update':'B02.create';if(action==='save-account')return ui.accountId?'B07.update':'B07.create';if(action==='save-point')return ui.pointEdit?.id?'B06.update':'B06.create';if(action==='save-role')return ui.roleId?'B08.update':'B08.create';if(action==='save-stock')return 'B03.'+ui.demo;if(action==='submit-refund'&&ui.view==='admin')return 'B04.refund';return actionPermissions[action];}
+function bindPermissions(){
+ if(ui.view==='admin')document.querySelectorAll('[data-action]').forEach(b=>{const key=actionPermission(b.dataset.action);if(key&&!can(key))b.remove();});
+ document.querySelectorAll('[data-permission-parent]').forEach(input=>input.onchange=()=>{if(!input.checked)document.querySelectorAll('[data-permission-child="'+input.value+'"]').forEach(c=>c.checked=false);});
+ document.querySelectorAll('[data-permission-child]').forEach(input=>input.onchange=()=>{if(input.checked)document.querySelector('[data-permission-parent="'+input.dataset.permissionChild+'"]').checked=true;});
+ const scope=document.querySelector('[name=accountScope]');if(scope){const update=()=>{document.querySelector('.point-permissions').hidden=scope.value==='all';};scope.onchange=update;update();}
+}

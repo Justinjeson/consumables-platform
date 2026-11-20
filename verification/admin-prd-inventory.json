@@ -1,0 +1,1018 @@
+{
+  "pages": {
+    "B04": {
+      "heading": "订单管理",
+      "headers": [
+        "订单 / 商品",
+        "联系人 / 取货点",
+        "金额",
+        "当前状态",
+        "创建时间",
+        "操作"
+      ],
+      "buttons": [
+        "运营管理员\n运营管理员\n⌄",
+        "扫码核销",
+        "查询",
+        "重置",
+        "全部\n4",
+        "待支付\n1",
+        "待取货\n1",
+        "已完成\n1",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "核销",
+        "首页",
+        "上一页",
+        "下一页",
+        "末页"
+      ],
+      "fields": [
+        {
+          "name": "orderNo",
+          "placeholder": "请输入订单号",
+          "type": "search",
+          "value": ""
+        },
+        {
+          "name": "contact",
+          "placeholder": "请输入联系人",
+          "type": "search",
+          "value": ""
+        },
+        {
+          "name": "from",
+          "placeholder": "",
+          "type": "date",
+          "value": ""
+        },
+        {
+          "name": "to",
+          "placeholder": "",
+          "type": "date",
+          "value": ""
+        },
+        {
+          "name": "",
+          "type": "select-one",
+          "value": "10"
+        }
+      ],
+      "text": "管理后台 / 订单管理\n订单管理\n运营管理员\n运营管理员\n⌄\n全部订单\n4\n总订单数\n待支付\n1\n等待用户完成付款\n待取货\n1\n已付款，等待核销\n已完成\n1\n已完成核销\n扫码核销\n订单号\n联系人\n创建日期\n至\n查询\n重置\n全部\n4\n待支付\n1\n待取货\n1\n已完成\n1\n订单 / 商品\t联系人 / 取货点\t金额\t当前状态\t创建时间\t操作\n\nDD2026102918580925553602\n五层加厚纸箱 × 1\n\t\n顾青\n科创园一号取货点\n\t¥6.80\t\n待支付\n\t2026/10/29 18:58:09\t\n详情\n\n\nDD2026102918580911336981\n蓄冷冰袋 × 8\n\t\n顾青\n科创园一号取货点\n\t¥19.20\t\n已取消\n\t2026/10/29 18:51:09\t\n详情\n\n\nDD2026102918580980010730\n轻量快递纸箱 × 20\n\t\n顾青\n科创园一号取货点\n\t¥78.00\t\n已完成\n\t2026/10/29 18:53:09\t\n详情\n\n\nDD2026102918580917157782\n五层加厚纸箱 × 12、透明封箱胶带 × 3\n\t\n顾青\n科创园一号取货点\n\t¥107.10\t\n待取货\n\t2026/10/29 18:55:09\t\n详情\n核销\n共 4 条 · 1–4 条\n每页\n10\n20\n50\n条\n首页\n上一页\n1 / 1\n下一页\n末页"
+    },
+    "B02": {
+      "heading": "商品管理",
+      "headers": [
+        "商品编码",
+        "商品",
+        "分类",
+        "售价",
+        "状态",
+        "操作"
+      ],
+      "buttons": [
+        "运营管理员\n运营管理员\n⌄",
+        "导入商品",
+        "新增商品",
+        "查询",
+        "重置",
+        "编辑",
+        "下架",
+        "编辑",
+        "下架",
+        "编辑",
+        "下架",
+        "编辑",
+        "下架",
+        "编辑",
+        "下架",
+        "编辑",
+        "下架",
+        "首页",
+        "上一页",
+        "下一页",
+        "末页"
+      ],
+      "fields": [
+        {
+          "name": "keyword",
+          "placeholder": "请输入商品名称",
+          "type": "search",
+          "value": ""
+        },
+        {
+          "name": "spec",
+          "type": "select-one",
+          "value": ""
+        },
+        {
+          "name": "category",
+          "type": "select-one",
+          "value": ""
+        },
+        {
+          "name": "status",
+          "type": "select-one",
+          "value": ""
+        },
+        {
+          "name": "",
+          "type": "select-one",
+          "value": "10"
+        }
+      ],
+      "text": "管理后台 / 商品管理\n商品管理\n运营管理员\n运营管理员\n⌄\n导入商品\n新增商品\n商品名称\n商品规格\n全部商品规格\n400 × 300 × 300 mm\n15 L · 箱体厚度 30 mm\n500 g · 注水型\n48 mm × 100 m\n100 × 150 mm · 500 张\n300 × 200 × 200 mm\n商品分类\n全部商品分类\n包装箱\n泡沫箱\n冰袋\n胶带\n标签\n状态\n全部状态\n上架\n下架\n查询\n重置\n商品编码\t商品\t分类\t售价\t状态\t操作\nHC-001\t\n五层加厚纸箱\n400 × 300 × 300 mm · 个\n\t包装箱\t¥6.80\t上架\t编辑下架\nHC-002\t\n冷链保温泡沫箱\n15 L · 箱体厚度 30 mm · 个\n\t泡沫箱\t¥18.90\t上架\t编辑下架\nHC-003\t\n蓄冷冰袋\n500 g · 注水型 · 袋\n\t冰袋\t¥2.40\t上架\t编辑下架\nHC-004\t\n透明封箱胶带\n48 mm × 100 m · 卷\n\t胶带\t¥8.50\t上架\t编辑下架\nHC-005\t\n热敏物流标签\n100 × 150 mm · 500 张 · 卷\n\t标签\t¥24.00\t上架\t编辑下架\nHC-006\t\n轻量快递纸箱\n300 × 200 × 200 mm · 个\n\t包装箱\t¥3.90\t上架\t编辑下架\n共 6 条 · 1–6 条\n每页\n10\n20\n50\n条\n首页\n上一页\n1 / 1\n下一页\n末页"
+    },
+    "B03": {
+      "heading": "库存管理",
+      "headers": [
+        "商品",
+        "账面库存",
+        "订单占用",
+        "可销售量",
+        "状态",
+        "操作"
+      ],
+      "buttons": [
+        "运营管理员\n运营管理员\n⌄",
+        "新增入库",
+        "查询",
+        "重置",
+        "明细",
+        "明细",
+        "明细",
+        "明细",
+        "明细",
+        "明细",
+        "首页",
+        "上一页",
+        "下一页",
+        "末页"
+      ],
+      "fields": [
+        {
+          "name": "keyword",
+          "placeholder": "请输入商品名称 / 规格",
+          "type": "search",
+          "value": ""
+        },
+        {
+          "name": "category",
+          "type": "select-one",
+          "value": ""
+        },
+        {
+          "name": "status",
+          "type": "select-one",
+          "value": ""
+        },
+        {
+          "name": "",
+          "type": "select-one",
+          "value": "10"
+        }
+      ],
+      "text": "管理后台 / 库存管理\n库存管理\n运营管理员\n运营管理员\n⌄\n科创园一号取货点\n当前固定取货点\n新增入库\n可售库存 = 账面库存 − 订单占用。补货后库存实时更新。\n商品名称 / 规格\n分类\n全部分类\n包装箱\n泡沫箱\n冰袋\n胶带\n标签\n库存状态\n全部库存状态\n有可售库存\n无可售库存\n查询\n重置\n商品\t账面库存\t订单占用\t可销售量\t状态\t操作\n\n五层加厚纸箱\n400 × 300 × 300 mm\n\t180\t18\t162\t有可售库存\t明细\n\n冷链保温泡沫箱\n15 L · 箱体厚度 30 mm\n\t96\t4\t92\t有可售库存\t明细\n\n蓄冷冰袋\n500 g · 注水型\n\t320\t10\t310\t有可售库存\t明细\n\n透明封箱胶带\n48 mm × 100 m\n\t120\t3\t117\t有可售库存\t明细\n\n热敏物流标签\n100 × 150 mm · 500 张\n\t68\t0\t68\t有可售库存\t明细\n\n轻量快递纸箱\n300 × 200 × 200 mm\n\t220\t0\t220\t有可售库存\t明细\n共 6 条 · 1–6 条\n每页\n10\n20\n50\n条\n首页\n上一页\n1 / 1\n下一页\n末页"
+    },
+    "B07": {
+      "heading": "账号管理",
+      "headers": [
+        "账号",
+        "角色",
+        "取货点",
+        "状态",
+        "操作"
+      ],
+      "buttons": [
+        "运营管理员\n运营管理员\n⌄",
+        "新增账号",
+        "查询",
+        "重置",
+        "编辑",
+        "重置密码",
+        "停用",
+        "编辑",
+        "重置密码",
+        "停用",
+        "首页",
+        "上一页",
+        "下一页",
+        "末页"
+      ],
+      "fields": [
+        {
+          "name": "keyword",
+          "placeholder": "请输入姓名 / 登录账号",
+          "type": "search",
+          "value": ""
+        },
+        {
+          "name": "role",
+          "type": "select-one",
+          "value": ""
+        },
+        {
+          "name": "status",
+          "type": "select-one",
+          "value": ""
+        },
+        {
+          "name": "",
+          "type": "select-one",
+          "value": "10"
+        }
+      ],
+      "text": "管理后台 / 账号管理\n账号管理\n运营管理员\n运营管理员\n⌄\n后台账号\n\n功能由角色决定，账号固定使用默认取货点。\n\n新增账号\n姓名 / 登录账号\n角色\n全部角色\n运营管理员\n取货员\n状态\n全部状态\n启用\n停用\n查询\n重置\n账号\t角色\t取货点\t状态\t操作\n\n运营管理员\nadmin\n\t运营管理员\t科创园一号取货点\t启用\t编辑重置密码停用\n\n一号点取货员\npickup\n\t取货员\t科创园一号取货点\t启用\t编辑重置密码停用\n共 2 条 · 1–2 条\n每页\n10\n20\n50\n条\n首页\n上一页\n1 / 1\n下一页\n末页"
+    },
+    "B08": {
+      "heading": "角色权限",
+      "headers": [
+        "角色",
+        "可访问模块",
+        "关联账号",
+        "操作"
+      ],
+      "buttons": [
+        "运营管理员\n运营管理员\n⌄",
+        "新增角色",
+        "查询",
+        "重置",
+        "编辑",
+        "删除",
+        "编辑",
+        "删除",
+        "首页",
+        "上一页",
+        "下一页",
+        "末页"
+      ],
+      "fields": [
+        {
+          "name": "keyword",
+          "placeholder": "请输入角色名称",
+          "type": "search",
+          "value": ""
+        },
+        {
+          "name": "used",
+          "type": "select-one",
+          "value": ""
+        },
+        {
+          "name": "",
+          "type": "select-one",
+          "value": "10"
+        }
+      ],
+      "text": "管理后台 / 角色权限\n角色权限\n运营管理员\n运营管理员\n⌄\n角色权限\n\n为不同岗位配置可见菜单和可执行操作。\n\n新增角色\n角色名称\n关联账号\n全部关联账号\n已关联\n未关联\n查询\n重置\n角色\t可访问模块\t关联账号\t操作\n\n运营管理员\n负责日常运营与权限配置\n\t订单管理、商品管理、库存管理、字典维护、账号管理、角色权限\t1\t编辑删除\n\n取货员\n查看授权点位订单并核销交货\n\t订单管理\t1\t编辑删除\n共 2 条 · 1–2 条\n每页\n10\n20\n50\n条\n首页\n上一页\n1 / 1\n下一页\n末页"
+    },
+    "B10": {
+      "heading": "字典维护",
+      "headers": [
+        "字典代码",
+        "字典名称",
+        "字典描述",
+        "值数量",
+        "更新时间",
+        "操作"
+      ],
+      "buttons": [
+        "运营管理员\n运营管理员\n⌄",
+        "查询",
+        "重置",
+        "PRODUCT-CATEGORY",
+        "编辑",
+        "PRODUCT-SPECIFICATION",
+        "编辑",
+        "UNIT-OF-MEASUREMENT",
+        "编辑",
+        "首页",
+        "上一页",
+        "下一页",
+        "末页"
+      ],
+      "fields": [
+        {
+          "name": "keyword",
+          "placeholder": "请输入字典名称",
+          "type": "search",
+          "value": ""
+        },
+        {
+          "name": "",
+          "type": "select-one",
+          "value": "10"
+        }
+      ],
+      "text": "管理后台 / 字典维护\n字典维护\n运营管理员\n运营管理员\n⌄\n字典名称\n查询\n重置\n字典代码\t字典名称\t字典描述\t值数量\t更新时间\t操作\nPRODUCT-CATEGORY\t商品分类\t定义商品的分类归属\t5\t2026-10-08\t编辑\nPRODUCT-SPECIFICATION\t商品规格\t定义商品的规格尺寸型号\t6\t2026-10-07\t编辑\nUNIT-OF-MEASUREMENT\t销售单位\t定义商品交易的计量单位\t3\t2026-10-06\t编辑\n共 3 条 · 1–3 条\n每页\n10\n20\n50\n条\n首页\n上一页\n1 / 1\n下一页\n末页"
+    }
+  },
+  "dialogs": {
+    "order-detail": {
+      "title": "订单详情 · 待支付",
+      "fields": [],
+      "buttons": [
+        "",
+        "关闭"
+      ],
+      "text": "订单详情 · 待支付\nDD2026102918580925553602\n待支付\n\n顾青 · 科创园一号取货点\n\n五层加厚纸箱 × 1 个\n¥6.80\n待支付\n\n订单尚未付款，请完成支付后到指定点领取。\n\n创建时间\n2026/10/29 18:58:09\n待付金额\n¥6.80\n五层加厚纸箱\n400 × 300 × 300 mm\n¥6.80 × 1 个\n¥6.80\n操作时间线\n订单创建，库存已预留\n2026/10/29 18:58:09\n关闭"
+    },
+    "scan": {
+      "title": "取货核销",
+      "fields": [
+        {
+          "name": "scanPoint",
+          "type": "select-one",
+          "required": false,
+          "value": "A"
+        },
+        {
+          "name": "scanCode",
+          "placeholder": "请扫码，或输入取货码 / 订单号",
+          "type": "text",
+          "required": false,
+          "value": ""
+        }
+      ],
+      "buttons": [
+        "",
+        "查询订单",
+        "关闭"
+      ],
+      "text": "取货核销\n顾客出示取货码\n扫码枪读取\n核对并交货\n当前办理点\n科创园一号取货点\n科创园二号取货点\n等待扫码枪扫描\n\n请扫描顾客小程序的取货二维码。扫码枪发送回车后自动查询订单。\n\n扫码枪输入 / 手动输入取货码\n查询订单\n扫码枪使用键盘输入模式，结束符设为 Enter。手动输码后也可按回车。\n扫描前请确认光标在输入框内\n关闭"
+    },
+    "product-edit": {
+      "title": "编辑商品",
+      "fields": [
+        {
+          "name": "pcode",
+          "placeholder": "",
+          "type": "text",
+          "required": true,
+          "value": "HC-001"
+        },
+        {
+          "name": "pname",
+          "placeholder": "",
+          "type": "text",
+          "required": false,
+          "value": "五层加厚纸箱"
+        },
+        {
+          "name": "pspec",
+          "type": "select-one",
+          "required": false,
+          "value": "400 × 300 × 300 mm"
+        },
+        {
+          "name": "pcat",
+          "type": "select-one",
+          "required": false,
+          "value": "包装箱"
+        },
+        {
+          "name": "pprice",
+          "placeholder": "",
+          "type": "number",
+          "required": false,
+          "value": "6.80"
+        },
+        {
+          "name": "punit",
+          "type": "select-one",
+          "required": false,
+          "value": "个"
+        }
+      ],
+      "buttons": [
+        "",
+        "替换图片",
+        "取消",
+        "保存商品"
+      ],
+      "text": "编辑商品\n商品图片\n1 张\n1:1 正方形图片\nJPG / PNG / WebP，≤5 MB\n短边≥200 px\n替换图片\n商品编码\n商品名称\n商品规格\n400 × 300 × 300 mm\n15 L · 箱体厚度 30 mm\n500 g · 注水型\n48 mm × 100 m\n100 × 150 mm · 500 张\n300 × 200 × 200 mm\n商品分类\n包装箱\n泡沫箱\n冰袋\n胶带\n标签\n售价（元）\n销售单位\n个\n袋\n卷\n\n商品编码需唯一。新商品默认下架，补货后再上架。\n\n取消\n保存商品"
+    },
+    "product-new": {
+      "title": "新增商品",
+      "fields": [
+        {
+          "name": "pcode",
+          "placeholder": "",
+          "type": "text",
+          "required": true,
+          "value": "HC-007"
+        },
+        {
+          "name": "pname",
+          "placeholder": "",
+          "type": "text",
+          "required": false,
+          "value": ""
+        },
+        {
+          "name": "pspec",
+          "type": "select-one",
+          "required": false,
+          "value": "400 × 300 × 300 mm"
+        },
+        {
+          "name": "pcat",
+          "type": "select-one",
+          "required": false,
+          "value": "包装箱"
+        },
+        {
+          "name": "pprice",
+          "placeholder": "",
+          "type": "number",
+          "required": false,
+          "value": ""
+        },
+        {
+          "name": "punit",
+          "type": "select-one",
+          "required": false,
+          "value": "个"
+        }
+      ],
+      "buttons": [
+        "",
+        "上传图片",
+        "取消",
+        "保存商品"
+      ],
+      "text": "新增商品\n商品图片\n1 张\n上传图片\n1:1 正方形图片\nJPG / PNG / WebP，≤5 MB\n短边≥200 px\n上传图片\n商品编码\n商品名称\n商品规格\n400 × 300 × 300 mm\n15 L · 箱体厚度 30 mm\n500 g · 注水型\n48 mm × 100 m\n100 × 150 mm · 500 张\n300 × 200 × 200 mm\n商品分类\n包装箱\n泡沫箱\n冰袋\n胶带\n标签\n售价（元）\n销售单位\n个\n袋\n卷\n\n商品编码需唯一。新商品默认下架，补货后再上架。\n\n取消\n保存商品"
+    },
+    "product-import": {
+      "title": "批量导入商品",
+      "fields": [
+        {
+          "name": "",
+          "placeholder": "",
+          "type": "file",
+          "required": false,
+          "value": ""
+        }
+      ],
+      "buttons": [
+        "",
+        "下载模板",
+        "取消",
+        "确认导入"
+      ],
+      "text": "批量导入商品\n上传商品 CSV 文件\n支持新增商品；商品编码已存在时更新已有商品。单个文件不超过 2 MB。\n下载模板\n\n表头固定为：商品编码、商品名称、商品规格、商品分类、销售单位、售价（元）。规格、分类和单位需先在字典维护中存在；导入商品默认下架。\n\n取消\n确认导入"
+    },
+    "stock-add": {
+      "title": "新增库存入库",
+      "fields": [
+        {
+          "name": "stockProduct",
+          "type": "select-one",
+          "required": false,
+          "value": "p1"
+        },
+        {
+          "name": "stockQty",
+          "placeholder": "请输入整数数量",
+          "type": "number",
+          "required": false,
+          "value": ""
+        },
+        {
+          "name": "stockReason",
+          "placeholder": "例如：搬运破损、盘点差异",
+          "type": "text",
+          "required": false,
+          "value": ""
+        }
+      ],
+      "buttons": [
+        "",
+        "取消",
+        "确认入库"
+      ],
+      "text": "新增库存入库\n\n收到新货后，填写本次新增数量，系统累加到现有库存。\n\n商品\n五层加厚纸箱 · 400 × 300 × 300 mm\n冷链保温泡沫箱 · 15 L · 箱体厚度 30 mm\n蓄冷冰袋 · 500 g · 注水型\n透明封箱胶带 · 48 mm × 100 m\n热敏物流标签 · 100 × 150 mm · 500 张\n轻量快递纸箱 · 300 × 200 × 200 mm\n科创园一号取货点\n账面 180 个 · 未交付占用 18 个\n本次新增入库数量\n入库备注（选填）\n\n按商品销售单位记录数量，保存时校验库存是否已被其他操作更新。\n\n取消\n确认入库"
+    },
+    "account-edit": {
+      "title": "编辑账号",
+      "fields": [
+        {
+          "name": "accountName",
+          "placeholder": "",
+          "type": "text",
+          "required": false,
+          "value": "运营管理员"
+        },
+        {
+          "name": "accountLogin",
+          "placeholder": "",
+          "type": "text",
+          "required": false,
+          "value": "admin"
+        },
+        {
+          "name": "accountRole",
+          "type": "select-one",
+          "required": false,
+          "value": "admin"
+        },
+        {
+          "name": "accountScope",
+          "placeholder": "",
+          "type": "hidden",
+          "required": false,
+          "value": "selected"
+        },
+        {
+          "name": "accountPoint",
+          "placeholder": "",
+          "type": "hidden",
+          "required": false,
+          "value": "A"
+        },
+        {
+          "name": "accountPassword",
+          "placeholder": "",
+          "type": "password",
+          "required": false,
+          "value": ""
+        }
+      ],
+      "buttons": [
+        "",
+        "取消",
+        "保存账号"
+      ],
+      "text": "编辑账号\n姓名\n登录账号\n角色\n运营管理员\n取货员\n取货点\n科创园一号取货点\n当前固定一个取货点\n重置密码（留空保持原密码）\n取消\n保存账号"
+    },
+    "account-new": {
+      "title": "新增账号",
+      "fields": [
+        {
+          "name": "accountName",
+          "placeholder": "",
+          "type": "text",
+          "required": false,
+          "value": ""
+        },
+        {
+          "name": "accountLogin",
+          "placeholder": "",
+          "type": "text",
+          "required": false,
+          "value": ""
+        },
+        {
+          "name": "accountRole",
+          "type": "select-one",
+          "required": false,
+          "value": "admin"
+        },
+        {
+          "name": "accountScope",
+          "placeholder": "",
+          "type": "hidden",
+          "required": false,
+          "value": "selected"
+        },
+        {
+          "name": "accountPoint",
+          "placeholder": "",
+          "type": "hidden",
+          "required": false,
+          "value": "A"
+        },
+        {
+          "name": "accountPassword",
+          "placeholder": "",
+          "type": "password",
+          "required": false,
+          "value": ""
+        }
+      ],
+      "buttons": [
+        "",
+        "取消",
+        "保存账号"
+      ],
+      "text": "新增账号\n姓名\n登录账号\n角色\n运营管理员\n取货员\n取货点\n科创园一号取货点\n当前固定一个取货点\n初始密码（8–64位）\n取消\n保存账号"
+    },
+    "reset-password": {
+      "title": "重置账号密码",
+      "fields": [
+        {
+          "name": "resetPassword",
+          "placeholder": "",
+          "type": "password",
+          "required": false,
+          "value": ""
+        },
+        {
+          "name": "resetPasswordConfirm",
+          "placeholder": "",
+          "type": "password",
+          "required": false,
+          "value": ""
+        }
+      ],
+      "buttons": [
+        "",
+        "取消",
+        "确认重置"
+      ],
+      "text": "重置账号密码\n新密码（8–64位）\n再次输入密码\n取消\n确认重置"
+    },
+    "role-edit": {
+      "title": "编辑角色",
+      "fields": [
+        {
+          "name": "roleName",
+          "placeholder": "",
+          "type": "text",
+          "required": false,
+          "value": "运营管理员"
+        },
+        {
+          "name": "roleDescription",
+          "placeholder": "",
+          "type": "text",
+          "required": false,
+          "value": "负责日常运营与权限配置"
+        },
+        {
+          "name": "permission",
+          "placeholder": "",
+          "type": "checkbox",
+          "required": false,
+          "value": "B04"
+        },
+        {
+          "name": "permission",
+          "placeholder": "",
+          "type": "checkbox",
+          "required": false,
+          "value": "B04.pickup"
+        },
+        {
+          "name": "permission",
+          "placeholder": "",
+          "type": "checkbox",
+          "required": false,
+          "value": "B04.query"
+        },
+        {
+          "name": "permission",
+          "placeholder": "",
+          "type": "checkbox",
+          "required": false,
+          "value": "B02"
+        },
+        {
+          "name": "permission",
+          "placeholder": "",
+          "type": "checkbox",
+          "required": false,
+          "value": "B02.create"
+        },
+        {
+          "name": "permission",
+          "placeholder": "",
+          "type": "checkbox",
+          "required": false,
+          "value": "B02.update"
+        },
+        {
+          "name": "permission",
+          "placeholder": "",
+          "type": "checkbox",
+          "required": false,
+          "value": "B02.toggle"
+        },
+        {
+          "name": "permission",
+          "placeholder": "",
+          "type": "checkbox",
+          "required": false,
+          "value": "B03"
+        },
+        {
+          "name": "permission",
+          "placeholder": "",
+          "type": "checkbox",
+          "required": false,
+          "value": "B03.add"
+        },
+        {
+          "name": "permission",
+          "placeholder": "",
+          "type": "checkbox",
+          "required": false,
+          "value": "B10"
+        },
+        {
+          "name": "permission",
+          "placeholder": "",
+          "type": "checkbox",
+          "required": false,
+          "value": "B10.create"
+        },
+        {
+          "name": "permission",
+          "placeholder": "",
+          "type": "checkbox",
+          "required": false,
+          "value": "B10.update"
+        },
+        {
+          "name": "permission",
+          "placeholder": "",
+          "type": "checkbox",
+          "required": false,
+          "value": "B10.delete"
+        },
+        {
+          "name": "permission",
+          "placeholder": "",
+          "type": "checkbox",
+          "required": false,
+          "value": "B07"
+        },
+        {
+          "name": "permission",
+          "placeholder": "",
+          "type": "checkbox",
+          "required": false,
+          "value": "B07.create"
+        },
+        {
+          "name": "permission",
+          "placeholder": "",
+          "type": "checkbox",
+          "required": false,
+          "value": "B07.update"
+        },
+        {
+          "name": "permission",
+          "placeholder": "",
+          "type": "checkbox",
+          "required": false,
+          "value": "B07.toggle"
+        },
+        {
+          "name": "permission",
+          "placeholder": "",
+          "type": "checkbox",
+          "required": false,
+          "value": "B07.password"
+        },
+        {
+          "name": "permission",
+          "placeholder": "",
+          "type": "checkbox",
+          "required": false,
+          "value": "B08"
+        },
+        {
+          "name": "permission",
+          "placeholder": "",
+          "type": "checkbox",
+          "required": false,
+          "value": "B08.create"
+        },
+        {
+          "name": "permission",
+          "placeholder": "",
+          "type": "checkbox",
+          "required": false,
+          "value": "B08.update"
+        },
+        {
+          "name": "permission",
+          "placeholder": "",
+          "type": "checkbox",
+          "required": false,
+          "value": "B08.delete"
+        }
+      ],
+      "buttons": [
+        "",
+        "取消",
+        "保存角色"
+      ],
+      "text": "编辑角色\n角色名称\n说明\n\n勾选模块即可查看对应页面，操作权限按需分配。账号绑定角色后立即生效。\n\n订单管理\n查看页面与数据\n扫码核销\n查询支付结果\n商品管理\n查看页面与数据\n新增\n修改\n上架 / 下架\n库存管理\n查看页面与数据\n新增入库\n字典维护\n查看页面与数据\n新增\n修改\n删除\n账号管理\n查看页面与数据\n新增\n修改\n启用 / 停用\n重置密码\n角色权限\n查看页面与数据\n新增\n修改\n删除\n取消\n保存角色"
+    },
+    "role-new": {
+      "title": "新增角色",
+      "fields": [
+        {
+          "name": "roleName",
+          "placeholder": "",
+          "type": "text",
+          "required": false,
+          "value": ""
+        },
+        {
+          "name": "roleDescription",
+          "placeholder": "",
+          "type": "text",
+          "required": false,
+          "value": ""
+        },
+        {
+          "name": "permission",
+          "placeholder": "",
+          "type": "checkbox",
+          "required": false,
+          "value": "B04"
+        },
+        {
+          "name": "permission",
+          "placeholder": "",
+          "type": "checkbox",
+          "required": false,
+          "value": "B04.pickup"
+        },
+        {
+          "name": "permission",
+          "placeholder": "",
+          "type": "checkbox",
+          "required": false,
+          "value": "B04.query"
+        },
+        {
+          "name": "permission",
+          "placeholder": "",
+          "type": "checkbox",
+          "required": false,
+          "value": "B02"
+        },
+        {
+          "name": "permission",
+          "placeholder": "",
+          "type": "checkbox",
+          "required": false,
+          "value": "B02.create"
+        },
+        {
+          "name": "permission",
+          "placeholder": "",
+          "type": "checkbox",
+          "required": false,
+          "value": "B02.update"
+        },
+        {
+          "name": "permission",
+          "placeholder": "",
+          "type": "checkbox",
+          "required": false,
+          "value": "B02.toggle"
+        },
+        {
+          "name": "permission",
+          "placeholder": "",
+          "type": "checkbox",
+          "required": false,
+          "value": "B03"
+        },
+        {
+          "name": "permission",
+          "placeholder": "",
+          "type": "checkbox",
+          "required": false,
+          "value": "B03.add"
+        },
+        {
+          "name": "permission",
+          "placeholder": "",
+          "type": "checkbox",
+          "required": false,
+          "value": "B10"
+        },
+        {
+          "name": "permission",
+          "placeholder": "",
+          "type": "checkbox",
+          "required": false,
+          "value": "B10.create"
+        },
+        {
+          "name": "permission",
+          "placeholder": "",
+          "type": "checkbox",
+          "required": false,
+          "value": "B10.update"
+        },
+        {
+          "name": "permission",
+          "placeholder": "",
+          "type": "checkbox",
+          "required": false,
+          "value": "B10.delete"
+        },
+        {
+          "name": "permission",
+          "placeholder": "",
+          "type": "checkbox",
+          "required": false,
+          "value": "B07"
+        },
+        {
+          "name": "permission",
+          "placeholder": "",
+          "type": "checkbox",
+          "required": false,
+          "value": "B07.create"
+        },
+        {
+          "name": "permission",
+          "placeholder": "",
+          "type": "checkbox",
+          "required": false,
+          "value": "B07.update"
+        },
+        {
+          "name": "permission",
+          "placeholder": "",
+          "type": "checkbox",
+          "required": false,
+          "value": "B07.toggle"
+        },
+        {
+          "name": "permission",
+          "placeholder": "",
+          "type": "checkbox",
+          "required": false,
+          "value": "B07.password"
+        },
+        {
+          "name": "permission",
+          "placeholder": "",
+          "type": "checkbox",
+          "required": false,
+          "value": "B08"
+        },
+        {
+          "name": "permission",
+          "placeholder": "",
+          "type": "checkbox",
+          "required": false,
+          "value": "B08.create"
+        },
+        {
+          "name": "permission",
+          "placeholder": "",
+          "type": "checkbox",
+          "required": false,
+          "value": "B08.update"
+        },
+        {
+          "name": "permission",
+          "placeholder": "",
+          "type": "checkbox",
+          "required": false,
+          "value": "B08.delete"
+        }
+      ],
+      "buttons": [
+        "",
+        "取消",
+        "保存角色"
+      ],
+      "text": "新增角色\n角色名称\n说明\n\n勾选模块即可查看对应页面，操作权限按需分配。账号绑定角色后立即生效。\n\n订单管理\n查看页面与数据\n扫码核销\n查询支付结果\n商品管理\n查看页面与数据\n新增\n修改\n上架 / 下架\n库存管理\n查看页面与数据\n新增入库\n字典维护\n查看页面与数据\n新增\n修改\n删除\n账号管理\n查看页面与数据\n新增\n修改\n启用 / 停用\n重置密码\n角色权限\n查看页面与数据\n新增\n修改\n删除\n取消\n保存角色"
+    },
+    "dictionary-edit": {
+      "title": "编辑字典：商品分类",
+      "fields": [
+        {
+          "name": "dictName",
+          "placeholder": "",
+          "type": "text",
+          "required": true,
+          "value": "商品分类"
+        },
+        {
+          "name": "dictDescription",
+          "placeholder": "",
+          "type": "text",
+          "required": false,
+          "value": "定义商品的分类归属"
+        },
+        {
+          "name": "dictValues",
+          "placeholder": "",
+          "type": "textarea",
+          "required": true,
+          "value": "包装箱，泡沫箱，冰袋，胶带，标签"
+        }
+      ],
+      "buttons": [
+        "",
+        "取消",
+        "确认保存"
+      ],
+      "text": "编辑字典：商品分类\n字典代码\nPRODUCT-CATEGORY\n字典名称 *\n字典描述\n字典值（逗号分隔）*\n\n字典值使用中文或英文逗号分隔；已被商品使用的字典值不能删除。\n\n取消\n确认保存"
+    }
+  }
+}

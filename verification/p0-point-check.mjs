@@ -1,0 +1,10 @@
+import { chromium } from 'file:///C:/Users/QHYS0196/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright/index.mjs';
+const browser=await chromium.launch({headless:true,channel:'msedge'});
+const page=await browser.newPage({viewport:{width:1512,height:1000}});
+const errors=[];page.on('pageerror',e=>errors.push(e.message));page.on('console',m=>{if(m.type()==='error')errors.push(m.text())});
+await page.goto('http://127.0.0.1:4173/',{waitUntil:'networkidle'});
+await page.evaluate(()=>{localStorage.removeItem('haocai-prototype-v5');sessionStorage.clear();});
+await page.reload({waitUntil:'networkidle'});
+await page.screenshot({path:'verification/p0-home-fixed-point.png',fullPage:true});
+console.log({point:await page.locator('.point-card').innerText(), action:await page.locator('.point-card').getAttribute('data-action'), errors});
+await browser.close();

@@ -1,0 +1,12 @@
+import { chromium } from 'file:///C:/Users/QHYS0196/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright/index.mjs';
+const browser = await chromium.launch({headless:true,channel:'msedge'});
+const page = await browser.newPage({viewport:{width:1440,height:1000}});
+const errors=[]; const failed=[];
+page.on('console', m=>{ if(m.type()==='error') errors.push(m.text()); });
+page.on('pageerror', e=>errors.push(e.message));
+page.on('requestfailed', r=>failed.push({url:r.url(),error:r.failure()?.errorText}));
+const resp=await page.goto('https://justinjeson.github.io/consumables-platform/',{waitUntil:'networkidle',timeout:60000});
+await page.screenshot({path:'verification/current-public-home-20261118.png',fullPage:true});
+const body=await page.locator('body').innerText();
+console.log(JSON.stringify({status:resp.status(),title:await page.title(),body:body.slice(0,2000),errors,failed},null,2));
+await browser.close();

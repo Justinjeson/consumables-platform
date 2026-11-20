@@ -1,0 +1,1568 @@
+{
+  "M01-1": {
+    "page": "M01",
+    "title": "切换取货点",
+    "target": ".point-card",
+    "prep": false,
+    "marked": {
+      "tag": "div",
+      "cls": "point-card fixed",
+      "text": "元谋一号取货点 科创园 A 座一层 · 服务中心 08:30–18:00 · 接单中 1",
+      "aria": "",
+      "dataAction": "",
+      "box": [
+        362,
+        260,
+        362,
+        83
+      ],
+      "badge": {
+        "x": 19,
+        "y": 124,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      394,
+      872
+    ]
+  },
+  "M01-2": {
+    "page": "M01",
+    "title": "搜索与分类",
+    "target": ".mini-search",
+    "prep": false,
+    "marked": {
+      "tag": "div",
+      "cls": "mini-search",
+      "text": "2",
+      "aria": "",
+      "dataAction": "",
+      "box": [
+        362,
+        356,
+        362,
+        39
+      ],
+      "badge": {
+        "x": 19,
+        "y": 220,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      394,
+      872
+    ]
+  },
+  "M01-3": {
+    "page": "M01",
+    "title": "加入、增减商品",
+    "target": ".catalog-stepper",
+    "prep": false,
+    "marked": {
+      "tag": "div",
+      "cls": "catalog-stepper",
+      "text": "3",
+      "aria": "",
+      "dataAction": "",
+      "box": [
+        672,
+        572,
+        28,
+        28
+      ],
+      "badge": {
+        "x": 328,
+        "y": 435,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      394,
+      872
+    ]
+  },
+  "M01-4": {
+    "page": "M01",
+    "title": "加入动画与角标",
+    "target": ".mini-tabbar [data-page=M03]",
+    "prep": false,
+    "marked": {
+      "tag": "button",
+      "cls": "",
+      "text": "购物车 4",
+      "aria": "购物车",
+      "dataAction": "",
+      "box": [
+        445,
+        935,
+        99,
+        49
+      ],
+      "badge": {
+        "x": 101,
+        "y": 798,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      394,
+      872
+    ]
+  },
+  "M01-5": {
+    "page": "M01",
+    "title": "打开商品",
+    "target": ".mini-product .art-tile",
+    "prep": false,
+    "marked": {
+      "tag": "button",
+      "cls": "art-tile",
+      "text": "5",
+      "aria": "",
+      "dataAction": "product",
+      "box": [
+        375,
+        497,
+        92,
+        92
+      ],
+      "badge": {
+        "x": 31,
+        "y": 360,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      394,
+      872
+    ]
+  },
+  "M02-1": {
+    "page": "M02",
+    "title": "图片轮播与手势",
+    "target": ".gallery-track",
+    "prep": false,
+    "marked": {
+      "tag": "div",
+      "cls": "gallery-track",
+      "text": "1",
+      "aria": "",
+      "dataAction": "",
+      "box": [
+        346,
+        244,
+        394,
+        394
+      ],
+      "badge": {
+        "x": 2,
+        "y": 107,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      394,
+      872
+    ]
+  },
+  "M02-2": {
+    "page": "M02",
+    "title": "详情购物车入口",
+    "target": ".detail-cart-button",
+    "prep": false,
+    "marked": {
+      "tag": "button",
+      "cls": "detail-cart-button",
+      "text": "2",
+      "aria": "打开购物车",
+      "dataAction": "detail-cart",
+      "box": [
+        682,
+        597,
+        42,
+        42
+      ],
+      "badge": {
+        "x": 339,
+        "y": 461,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      394,
+      872
+    ]
+  },
+  "M02-3": {
+    "page": "M02",
+    "title": "数量调整",
+    "target": ".qty",
+    "prep": false,
+    "marked": {
+      "tag": "div",
+      "cls": "qty",
+      "text": "− 1 + 3",
+      "aria": "",
+      "dataAction": "",
+      "box": [
+        617,
+        787,
+        90,
+        26
+      ],
+      "badge": {
+        "x": 273,
+        "y": 650,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      394,
+      872
+    ]
+  },
+  "M02-4": {
+    "page": "M02",
+    "title": "加入购物车",
+    "target": "[data-action=detail-add]",
+    "prep": false,
+    "marked": {
+      "tag": "button",
+      "cls": "btn btn-secondary",
+      "text": "加入购物车 4",
+      "aria": "",
+      "dataAction": "detail-add",
+      "box": [
+        362,
+        930,
+        177,
+        42
+      ],
+      "badge": {
+        "x": 19,
+        "y": 794,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      394,
+      872
+    ]
+  },
+  "M02-5": {
+    "page": "M02",
+    "title": "立即购买",
+    "target": "[data-action=buy]",
+    "prep": false,
+    "marked": {
+      "tag": "button",
+      "cls": "btn btn-primary",
+      "text": "立即购买 5",
+      "aria": "",
+      "dataAction": "buy",
+      "box": [
+        549,
+        930,
+        175,
+        42
+      ],
+      "badge": {
+        "x": 205,
+        "y": 793,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      394,
+      872
+    ]
+  },
+  "M03-1": {
+    "page": "M03",
+    "title": "商品跳转详情",
+    "target": ".cart-product-link",
+    "prep": false,
+    "marked": {
+      "tag": "button",
+      "cls": "cart-product-link",
+      "text": "1",
+      "aria": "查看 五层加厚纸箱",
+      "dataAction": "cart-product",
+      "box": [
+        403,
+        406,
+        64,
+        64
+      ],
+      "badge": {
+        "x": 59,
+        "y": 269,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      394,
+      872
+    ]
+  },
+  "M03-2": {
+    "page": "M03",
+    "title": "勾选与全选",
+    "target": ".cart-checkout-bar .check-label",
+    "prep": false,
+    "marked": {
+      "tag": "label",
+      "cls": "check-label",
+      "text": "全选 2",
+      "aria": "",
+      "dataAction": "",
+      "box": [
+        358,
+        887,
+        49,
+        19
+      ],
+      "badge": {
+        "x": 14,
+        "y": 750,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      394,
+      872
+    ]
+  },
+  "M03-3": {
+    "page": "M03",
+    "title": "数量与删除",
+    "target": ".cart-row .qty",
+    "prep": false,
+    "marked": {
+      "tag": "div",
+      "cls": "qty",
+      "text": "− 1 + 3",
+      "aria": "",
+      "dataAction": "",
+      "box": [
+        629,
+        452,
+        82,
+        26
+      ],
+      "badge": {
+        "x": 285,
+        "y": 315,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      394,
+      872
+    ]
+  },
+  "M03-4": {
+    "page": "M03",
+    "title": "价格变化确认",
+    "target": "[data-action=refresh-price]",
+    "prep": true,
+    "marked": {
+      "tag": "button",
+      "cls": "text-button",
+      "text": "确认新价格 4",
+      "aria": "",
+      "dataAction": "refresh-price",
+      "box": [
+        601,
+        447,
+        55,
+        17
+      ],
+      "badge": {
+        "x": 257,
+        "y": 310,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      394,
+      872
+    ]
+  },
+  "M03-5": {
+    "page": "M03",
+    "title": "结算",
+    "target": "[data-action=checkout]",
+    "prep": false,
+    "marked": {
+      "tag": "button",
+      "cls": "btn btn-primary",
+      "text": "结算 (2) 5",
+      "aria": "",
+      "dataAction": "checkout",
+      "box": [
+        632,
+        875,
+        96,
+        42
+      ],
+      "badge": {
+        "x": 288,
+        "y": 738,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      394,
+      872
+    ]
+  },
+  "M04-1": {
+    "page": "M04",
+    "title": "联系人与备注",
+    "target": "[name=name]",
+    "prep": false,
+    "marked": {
+      "tag": "input",
+      "cls": "",
+      "text": "顾青",
+      "aria": "",
+      "dataAction": "",
+      "box": [
+        379,
+        424,
+        328,
+        38
+      ],
+      "badge": {
+        "x": 35,
+        "y": 287,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      394,
+      872
+    ]
+  },
+  "M04-2": {
+    "page": "M04",
+    "title": "切换点位",
+    "target": ".point-card",
+    "prep": false,
+    "marked": {
+      "tag": "div",
+      "cls": "point-card fixed",
+      "text": "元谋一号取货点 科创园 A 座一层 · 服务中心 08:30–18:00 · 接单中 2",
+      "aria": "",
+      "dataAction": "",
+      "box": [
+        362,
+        260,
+        362,
+        83
+      ],
+      "badge": {
+        "x": 19,
+        "y": 124,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      394,
+      872
+    ]
+  },
+  "M04-3": {
+    "page": "M04",
+    "title": "提交订单",
+    "target": "[data-action=submit-order]",
+    "prep": false,
+    "marked": {
+      "tag": "button",
+      "cls": "btn btn-primary",
+      "text": "提交订单 3",
+      "aria": "",
+      "dataAction": "submit-order",
+      "box": [
+        422,
+        930,
+        302,
+        42
+      ],
+      "badge": {
+        "x": 78,
+        "y": 793,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      394,
+      872
+    ]
+  },
+  "M04-4": {
+    "page": "M04",
+    "title": "返回",
+    "target": ".nav-back",
+    "prep": false,
+    "marked": {
+      "tag": "button",
+      "cls": "nav-back",
+      "text": "4",
+      "aria": "返回",
+      "dataAction": "back",
+      "box": [
+        356,
+        201,
+        36,
+        40
+      ],
+      "badge": {
+        "x": 12,
+        "y": 64,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      394,
+      872
+    ]
+  },
+  "M05-1": {
+    "page": "M05",
+    "title": "登录与列表",
+    "target": ".mini-order",
+    "prep": false,
+    "marked": {
+      "tag": "article",
+      "cls": "mini-order",
+      "text": "元谋一号取货点 待支付 五层加厚纸箱 400 × 300 × 300 mm ×1 DD20261117000007 · ",
+      "aria": "",
+      "dataAction": "",
+      "box": [
+        362,
+        305,
+        362,
+        251
+      ],
+      "badge": {
+        "x": 19,
+        "y": 169,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      394,
+      872
+    ]
+  },
+  "M05-2": {
+    "page": "M05",
+    "title": "状态筛选",
+    "target": ".order-tabs",
+    "prep": false,
+    "marked": {
+      "tag": "div",
+      "cls": "order-tabs",
+      "text": "全部 待支付 待取货 已完成 已取消 2",
+      "aria": "",
+      "dataAction": "",
+      "box": [
+        346,
+        244,
+        394,
+        45
+      ],
+      "badge": {
+        "x": 2,
+        "y": 107,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      394,
+      872
+    ]
+  },
+  "M05-3": {
+    "page": "M05",
+    "title": "查看详情 / 取货凭证",
+    "target": "[data-action=order]",
+    "prep": false,
+    "marked": {
+      "tag": "button",
+      "cls": "btn btn-secondary",
+      "text": "查看详情 3",
+      "aria": "",
+      "dataAction": "order",
+      "box": [
+        635,
+        507,
+        72,
+        32
+      ],
+      "badge": {
+        "x": 292,
+        "y": 371,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      394,
+      872
+    ]
+  },
+  "M05-4": {
+    "page": "M05",
+    "title": "确认取货",
+    "target": "[data-action=confirm-receipt]",
+    "prep": false,
+    "marked": {
+      "tag": "button",
+      "cls": "btn btn-primary",
+      "text": "确认取货 4",
+      "aria": "",
+      "dataAction": "confirm-receipt",
+      "box": [
+        637,
+        809,
+        70,
+        32
+      ],
+      "badge": {
+        "x": 293,
+        "y": 715,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      394,
+      872
+    ]
+  },
+  "M06-1": {
+    "page": "M06",
+    "title": "去支付与收银台",
+    "target": "[data-action=pay]",
+    "prep": true,
+    "marked": {
+      "tag": "button",
+      "cls": "btn btn-primary",
+      "text": "去支付 1",
+      "aria": "",
+      "dataAction": "pay",
+      "box": [
+        549,
+        886,
+        175,
+        42
+      ],
+      "badge": {
+        "x": 205,
+        "y": 793,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      394,
+      872
+    ]
+  },
+  "M06-2": {
+    "page": "M06",
+    "title": "取消/支付失败",
+    "target": "[data-action=cashier-cancel]",
+    "prep": true,
+    "marked": {
+      "tag": "button",
+      "cls": "btn btn-secondary",
+      "text": "取消 2",
+      "aria": "",
+      "dataAction": "cashier-cancel",
+      "box": [
+        366,
+        939,
+        173,
+        42
+      ],
+      "badge": {
+        "x": 23,
+        "y": 803,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      394,
+      872
+    ]
+  },
+  "M06-4": {
+    "page": "M06",
+    "title": "取消与超时",
+    "target": "[data-action=cancel-order]",
+    "prep": true,
+    "marked": {
+      "tag": "button",
+      "cls": "btn btn-secondary",
+      "text": "取消订单 4",
+      "aria": "",
+      "dataAction": "cancel-order",
+      "box": [
+        362,
+        886,
+        177,
+        42
+      ],
+      "badge": {
+        "x": 19,
+        "y": 794,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      394,
+      872
+    ]
+  },
+  "M06-8": {
+    "page": "M06",
+    "title": "取货凭证",
+    "target": ".pickup-ticket",
+    "prep": true,
+    "marked": {
+      "tag": "div",
+      "cls": "pickup-ticket",
+      "text": "取货凭证 · 整单领取 0000 0001 请向取货点工作人员出示 8",
+      "aria": "",
+      "dataAction": "",
+      "box": [
+        362,
+        408,
+        362,
+        246
+      ],
+      "badge": {
+        "x": 19,
+        "y": 272,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      394,
+      872
+    ]
+  },
+  "M06-9": {
+    "page": "M06",
+    "title": "确认取货",
+    "target": "[data-action=confirm-receipt]",
+    "prep": true,
+    "marked": {
+      "tag": "button",
+      "cls": "btn btn-primary",
+      "text": "确认取货 9",
+      "aria": "",
+      "dataAction": "confirm-receipt",
+      "box": [
+        362,
+        886,
+        362,
+        42
+      ],
+      "badge": {
+        "x": 18,
+        "y": 793,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      394,
+      872
+    ]
+  },
+  "M07-1": {
+    "page": "M07",
+    "title": "微信授权登录",
+    "target": "[data-action=login-mini]",
+    "prep": true,
+    "marked": {
+      "tag": "button",
+      "cls": "btn btn-primary",
+      "text": "微信授权登录 1",
+      "aria": "",
+      "dataAction": "login-mini",
+      "box": [
+        486,
+        413,
+        114,
+        38
+      ],
+      "badge": {
+        "x": 142,
+        "y": 276,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      394,
+      872
+    ]
+  },
+  "M07-2": {
+    "page": "M07",
+    "title": "手机号授权",
+    "target": "[data-action=phone-use-other]",
+    "prep": true,
+    "marked": {
+      "tag": "button",
+      "cls": "phone-auth-other-link",
+      "text": "使用其他号码 2",
+      "aria": "",
+      "dataAction": "phone-use-other",
+      "box": [
+        366,
+        817,
+        354,
+        16
+      ],
+      "badge": {
+        "x": 22,
+        "y": 680,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      394,
+      872
+    ]
+  },
+  "M07-4": {
+    "page": "M07",
+    "title": "协议阅读与退出",
+    "target": "[data-action=agreement]",
+    "prep": false,
+    "marked": {
+      "tag": "button",
+      "cls": "settings-row",
+      "text": "用户协议与隐私说明 4",
+      "aria": "",
+      "dataAction": "agreement",
+      "box": [
+        379,
+        497,
+        328,
+        47
+      ],
+      "badge": {
+        "x": 35,
+        "y": 360,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      394,
+      872
+    ]
+  },
+  "B01-1": {
+    "page": "B01",
+    "title": "登录",
+    "target": ".login-card button[type=submit]",
+    "prep": false,
+    "marked": {
+      "tag": "button",
+      "cls": "btn btn-primary wide",
+      "text": "登录 1",
+      "aria": "",
+      "dataAction": "",
+      "box": [
+        253,
+        548,
+        338,
+        38
+      ],
+      "badge": {
+        "x": 33,
+        "y": 393,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      430,
+      480
+    ]
+  },
+  "B01-2": {
+    "page": "B01",
+    "title": "会话与路由保护",
+    "target": ".login-card",
+    "prep": false,
+    "marked": {
+      "tag": "form",
+      "cls": "login-card",
+      "text": "登录运营后台 使用已配置的后台账号进入管理系统 账号 密码 登录 2",
+      "aria": "",
+      "dataAction": "",
+      "box": [
+        217,
+        226,
+        410,
+        396
+      ],
+      "badge": {
+        "x": -2,
+        "y": 72,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      430,
+      480
+    ]
+  },
+  "B02-1": {
+    "page": "B02",
+    "title": "列表筛选",
+    "target": ".list-query",
+    "prep": false,
+    "marked": {
+      "tag": "form",
+      "cls": "list-query",
+      "text": "商品名称 商品规格 全部商品规格 400 × 300 × 300 mm 15 L · 箱体厚度 30 mm 500 g ",
+      "aria": "",
+      "dataAction": "",
+      "box": [
+        245,
+        244,
+        951,
+        96
+      ],
+      "badge": {
+        "x": 33,
+        "y": 177,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      1005,
+      1376
+    ]
+  },
+  "B02-2": {
+    "page": "B02",
+    "title": "上传与裁剪",
+    "target": "[data-action=upload-image][data-target=\"cover\"]",
+    "prep": true,
+    "marked": {
+      "tag": "button",
+      "cls": "btn btn-secondary",
+      "text": "替换图片 2",
+      "aria": "",
+      "dataAction": "upload-image",
+      "box": [
+        412,
+        442,
+        68,
+        38
+      ],
+      "badge": {
+        "x": 415,
+        "y": 515,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      1600,
+      1356
+    ]
+  },
+  "B02-3": {
+    "page": "B02",
+    "title": "新增与编辑",
+    "target": "[data-action=edit-product]",
+    "prep": false,
+    "marked": {
+      "tag": "button",
+      "cls": "btn btn-ghost",
+      "text": "编辑 3",
+      "aria": "",
+      "dataAction": "edit-product",
+      "box": [
+        1014,
+        420,
+        54,
+        38
+      ],
+      "badge": {
+        "x": 801,
+        "y": 352,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      1005,
+      1376
+    ]
+  },
+  "B02-4": {
+    "page": "B02",
+    "title": "上下架",
+    "target": "[data-action=toggle-product]",
+    "prep": false,
+    "marked": {
+      "tag": "button",
+      "cls": "btn btn-ghost",
+      "text": "下架 4",
+      "aria": "",
+      "dataAction": "toggle-product",
+      "box": [
+        1068,
+        420,
+        54,
+        38
+      ],
+      "badge": {
+        "x": 855,
+        "y": 352,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      1005,
+      1376
+    ]
+  },
+  "B02-6": {
+    "page": "B02",
+    "title": "组合查询与分页",
+    "target": ".list-pagination > div",
+    "prep": false,
+    "marked": {
+      "tag": "div",
+      "cls": "",
+      "text": "首页 上一页 1 / 1 下一页 末页 6",
+      "aria": "",
+      "dataAction": "",
+      "box": [
+        923,
+        583,
+        273,
+        32
+      ],
+      "badge": {
+        "x": 710,
+        "y": 811,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      1005,
+      1376
+    ]
+  },
+  "B03-2": {
+    "page": "B03",
+    "title": "补货",
+    "target": "[data-action=stock-add]",
+    "prep": false,
+    "marked": {
+      "tag": "button",
+      "cls": "btn btn-primary",
+      "text": "新增入库 2",
+      "aria": "",
+      "dataAction": "stock-add",
+      "box": [
+        1110,
+        199,
+        86,
+        38
+      ],
+      "badge": {
+        "x": 897,
+        "y": 131,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      1005,
+      1331
+    ]
+  },
+  "B03-6": {
+    "page": "B03",
+    "title": "组合查询与分页",
+    "target": ".list-pagination > div",
+    "prep": false,
+    "marked": {
+      "tag": "div",
+      "cls": "",
+      "text": "首页 上一页 1 / 1 下一页 末页 6",
+      "aria": "",
+      "dataAction": "",
+      "box": [
+        923,
+        649,
+        273,
+        32
+      ],
+      "badge": {
+        "x": 710,
+        "y": 832,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      1005,
+      1331
+    ]
+  },
+  "B04-1": {
+    "page": "B04",
+    "title": "查询与状态详情",
+    "target": ".list-query",
+    "prep": false,
+    "marked": {
+      "tag": "form",
+      "cls": "list-query order-query",
+      "text": "订单号 联系人 创建日期 至 查询 重置 1",
+      "aria": "",
+      "dataAction": "",
+      "box": [
+        264,
+        394,
+        913,
+        62
+      ],
+      "badge": {
+        "x": 51,
+        "y": 326,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      1005,
+      1473
+    ]
+  },
+  "B04-2": {
+    "page": "B04",
+    "title": "凭证查询",
+    "target": "[data-action=scan]",
+    "prep": false,
+    "marked": {
+      "tag": "button",
+      "cls": "btn btn-primary",
+      "text": "扫码核销 2",
+      "aria": "",
+      "dataAction": "scan",
+      "box": [
+        1110,
+        325,
+        86,
+        38
+      ],
+      "badge": {
+        "x": 897,
+        "y": 257,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      1005,
+      1473
+    ]
+  },
+  "B04-3": {
+    "page": "B04",
+    "title": "确认核销",
+    "target": "[data-action=confirm-pickup]",
+    "prep": true,
+    "marked": {
+      "tag": "button",
+      "cls": "btn btn-primary",
+      "text": "确认核销并交货 3",
+      "aria": "",
+      "dataAction": "confirm-pickup",
+      "box": [
+        726,
+        963,
+        128,
+        40
+      ],
+      "badge": {
+        "x": 728,
+        "y": 1035,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      1600,
+      1680
+    ]
+  },
+  "B07-1": {
+    "page": "B07",
+    "title": "新增账号",
+    "target": "[data-action=new-account]",
+    "prep": false,
+    "marked": {
+      "tag": "button",
+      "cls": "btn btn-primary",
+      "text": "新增账号 1",
+      "aria": "",
+      "dataAction": "new-account",
+      "box": [
+        1110,
+        205,
+        86,
+        38
+      ],
+      "badge": {
+        "x": 897,
+        "y": 137,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      1005,
+      1234
+    ]
+  },
+  "B07-2": {
+    "page": "B07",
+    "title": "编辑账号",
+    "target": "[data-action=edit-account]",
+    "prep": false,
+    "marked": {
+      "tag": "button",
+      "cls": "btn btn-ghost",
+      "text": "编辑 2",
+      "aria": "",
+      "dataAction": "edit-account",
+      "box": [
+        784,
+        444,
+        54,
+        38
+      ],
+      "badge": {
+        "x": 571,
+        "y": 376,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      1005,
+      1234
+    ]
+  },
+  "B07-3": {
+    "page": "B07",
+    "title": "停用与启用",
+    "target": "[data-action=toggle-account]",
+    "prep": false,
+    "marked": {
+      "tag": "button",
+      "cls": "btn btn-ghost",
+      "text": "停用 3",
+      "aria": "",
+      "dataAction": "toggle-account",
+      "box": [
+        916,
+        444,
+        54,
+        38
+      ],
+      "badge": {
+        "x": 703,
+        "y": 376,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      1005,
+      1234
+    ]
+  },
+  "B07-4": {
+    "page": "B07",
+    "title": "头像、改密与退出",
+    "target": ".account-menu",
+    "prep": true,
+    "marked": {
+      "tag": "div",
+      "cls": "account-menu",
+      "text": "admin 修改密码 退出登录 4",
+      "aria": "",
+      "dataAction": "",
+      "box": [
+        956,
+        155,
+        240,
+        150
+      ],
+      "badge": {
+        "x": 744,
+        "y": 88,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      1005,
+      1234
+    ]
+  },
+  "B07-5": {
+    "page": "B07",
+    "title": "重置密码",
+    "target": "[data-action=reset-password]",
+    "prep": false,
+    "marked": {
+      "tag": "button",
+      "cls": "btn btn-ghost",
+      "text": "重置密码 5",
+      "aria": "",
+      "dataAction": "reset-password",
+      "box": [
+        838,
+        444,
+        78,
+        38
+      ],
+      "badge": {
+        "x": 625,
+        "y": 376,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      1005,
+      1234
+    ]
+  },
+  "B07-6": {
+    "page": "B07",
+    "title": "组合查询与分页",
+    "target": ".list-pagination > div",
+    "prep": false,
+    "marked": {
+      "tag": "div",
+      "cls": "",
+      "text": "首页 上一页 1 / 1 下一页 末页 6",
+      "aria": "",
+      "dataAction": "",
+      "box": [
+        923,
+        559,
+        273,
+        32
+      ],
+      "badge": {
+        "x": 710,
+        "y": 514,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      1005,
+      1234
+    ]
+  },
+  "B08-1": {
+    "page": "B08",
+    "title": "查询角色",
+    "target": ".list-query",
+    "prep": false,
+    "marked": {
+      "tag": "form",
+      "cls": "list-query",
+      "text": "角色名称 关联账号 全部关联账号 已关联 未关联 查询 重置 1",
+      "aria": "",
+      "dataAction": "",
+      "box": [
+        245,
+        272,
+        951,
+        96
+      ],
+      "badge": {
+        "x": 33,
+        "y": 205,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      1005,
+      1196
+    ]
+  },
+  "B08-2": {
+    "page": "B08",
+    "title": "新增角色",
+    "target": "[data-action=new-role]",
+    "prep": false,
+    "marked": {
+      "tag": "button",
+      "cls": "btn btn-primary",
+      "text": "新增角色 2",
+      "aria": "",
+      "dataAction": "new-role",
+      "box": [
+        1110,
+        205,
+        86,
+        38
+      ],
+      "badge": {
+        "x": 897,
+        "y": 137,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      1005,
+      1196
+    ]
+  },
+  "B08-3": {
+    "page": "B08",
+    "title": "修改角色与即时生效",
+    "target": "[data-action=edit-role]",
+    "prep": false,
+    "marked": {
+      "tag": "button",
+      "cls": "btn btn-ghost",
+      "text": "编辑 3",
+      "aria": "",
+      "dataAction": "edit-role",
+      "box": [
+        1013,
+        444,
+        54,
+        38
+      ],
+      "badge": {
+        "x": 800,
+        "y": 376,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      1005,
+      1196
+    ]
+  },
+  "B08-4": {
+    "page": "B08",
+    "title": "删除角色",
+    "target": "[data-action=delete-role]",
+    "prep": false,
+    "marked": {
+      "tag": "button",
+      "cls": "btn btn-ghost",
+      "text": "删除 4",
+      "aria": "",
+      "dataAction": "delete-role",
+      "box": [
+        1067,
+        444,
+        54,
+        38
+      ],
+      "badge": {
+        "x": 854,
+        "y": 376,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      1005,
+      1196
+    ]
+  },
+  "B08-5": {
+    "page": "B08",
+    "title": "组合查询与分页",
+    "target": ".list-pagination > div",
+    "prep": false,
+    "marked": {
+      "tag": "div",
+      "cls": "",
+      "text": "首页 上一页 1 / 1 下一页 末页 5",
+      "aria": "",
+      "dataAction": "",
+      "box": [
+        923,
+        559,
+        273,
+        32
+      ],
+      "badge": {
+        "x": 710,
+        "y": 514,
+        "w": 20,
+        "h": 20
+      }
+    },
+    "shotSize": [
+      1005,
+      1196
+    ]
+  }
+}

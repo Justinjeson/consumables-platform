@@ -1,0 +1,6 @@
+PASS M01: readable initial node, zoom/reset/fit, drag, wheel, expand and Escape restore
+PASS 16 page overview diagrams and 79 function diagrams: readable text, complete labels, no clipping
+PASS PRD: all 10 mindmap/architecture/business diagrams use readable viewers
+PASS Admin: expanded graph closes without closing underlying requirements sidebar
+PASS 390px viewport: controls and expanded graph stay inside screen
+PASS No browser runtime errors

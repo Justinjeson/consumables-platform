@@ -1,0 +1,21 @@
+import { chromium } from 'file:///C:/Users/QHYS0196/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright/index.mjs';
+const browser=await chromium.launch({headless:true,channel:'msedge'});
+const page=await browser.newPage({viewport:{width:1512,height:1000}});
+const errors=[];page.on('pageerror',e=>errors.push(e.message));page.on('console',m=>{if(m.type()==='error')errors.push(m.text())});
+await page.goto('http://127.0.0.1:4173/',{waitUntil:'networkidle'});
+await page.evaluate(()=>{localStorage.removeItem('haocai-prototype-v5');sessionStorage.clear();});
+await page.reload({waitUntil:'networkidle'});
+await page.locator('[data-view=admin]').click();
+await page.locator('[name=login]').fill('admin');await page.locator('[name=password]').fill('prototype');await page.locator('.login-card button[type=submit]').click();
+await page.locator('.admin-nav [data-page=B02]').click();
+await page.locator('[data-action=edit-product]').first().click();
+const text=await page.locator('.dialog').innerText();
+if(text.includes('商品图片')===false||text.includes('5 张')||text.includes('前移'))throw new Error('product dialog still too complex');
+await page.screenshot({path:'verification/p0-product-dialog.png',fullPage:true});
+await page.locator('.dialog [data-action=close-modal]').last().click();
+await page.locator('.admin-nav [data-page=B07]').click();
+await page.locator('[data-action=new-account]').click();
+await page.screenshot({path:'verification/p0-account-dialog.png',fullPage:true});
+console.log('dialog checks', {productText:text.slice(0,600),errors});
+await browser.close();
+

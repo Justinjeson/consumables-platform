@@ -1,0 +1,871 @@
+{
+  "M01-1": {
+    "title": "切换取货点",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/M01-1-切换取货点.png",
+        "caption": "1. 切换取货点：图中红色编号标出对应操作位置。",
+        "width": 394,
+        "height": 872
+      }
+    ]
+  },
+  "M01-2": {
+    "title": "搜索与分类",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/M01-2-搜索与分类.png",
+        "caption": "2. 搜索与分类：图中红色编号标出对应操作位置。",
+        "width": 394,
+        "height": 872
+      }
+    ]
+  },
+  "M01-3": {
+    "title": "加入、增减商品",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/M01-3-加入-增减商品.png",
+        "caption": "3. 加入、增减商品：图中红色编号标出对应操作位置。",
+        "width": 394,
+        "height": 872
+      }
+    ]
+  },
+  "M01-4": {
+    "title": "加入动画与角标",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/M01-4-加入动画与角标.png",
+        "caption": "4. 加入动画与角标：图中红色编号标出对应操作位置。",
+        "width": 394,
+        "height": 872
+      }
+    ]
+  },
+  "M01-5": {
+    "title": "打开商品",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/M01-5-打开商品.png",
+        "caption": "5. 打开商品：图中红色编号标出对应操作位置。",
+        "width": 394,
+        "height": 872
+      }
+    ]
+  },
+  "M02-1": {
+    "title": "图片轮播与手势",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/M02-1-图片轮播与手势.png",
+        "caption": "1. 图片轮播与手势：图中红色编号标出对应操作位置。",
+        "width": 394,
+        "height": 872
+      }
+    ]
+  },
+  "M02-2": {
+    "title": "详情购物车入口",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/M02-2-详情购物车入口.png",
+        "caption": "2. 详情购物车入口：图中红色编号标出对应操作位置。",
+        "width": 394,
+        "height": 872
+      }
+    ]
+  },
+  "M02-3": {
+    "title": "数量调整",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/M02-3-数量调整.png",
+        "caption": "3. 数量调整：图中红色编号标出对应操作位置。",
+        "width": 394,
+        "height": 872
+      }
+    ]
+  },
+  "M02-4": {
+    "title": "加入购物车",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/M02-4-加入购物车.png",
+        "caption": "4. 加入购物车：图中红色编号标出对应操作位置。",
+        "width": 394,
+        "height": 872
+      }
+    ]
+  },
+  "M02-5": {
+    "title": "立即购买",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/M02-5-立即购买.png",
+        "caption": "5. 立即购买：图中红色编号标出对应操作位置。",
+        "width": 394,
+        "height": 872
+      }
+    ]
+  },
+  "M03-1": {
+    "title": "商品跳转详情",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/M03-1-商品跳转详情.png",
+        "caption": "1. 商品跳转详情：图中红色编号标出对应操作位置。",
+        "width": 394,
+        "height": 872
+      }
+    ]
+  },
+  "M03-2": {
+    "title": "勾选与全选",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/M03-2-勾选与全选.png",
+        "caption": "2. 勾选与全选：图中红色编号标出对应操作位置。",
+        "width": 394,
+        "height": 872
+      }
+    ]
+  },
+  "M03-3": {
+    "title": "数量与删除",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/M03-3-数量与删除.png",
+        "caption": "3. 数量与删除：图中红色编号标出对应操作位置。",
+        "width": 394,
+        "height": 872
+      }
+    ]
+  },
+  "M03-4": {
+    "title": "价格变化确认",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/M03-4-价格变化确认.png",
+        "caption": "4. 价格变化确认：图中红色编号标出对应操作位置。",
+        "width": 394,
+        "height": 872
+      }
+    ]
+  },
+  "M03-5": {
+    "title": "结算",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/M03-5-结算.png",
+        "caption": "5. 结算：图中红色编号标出对应操作位置。",
+        "width": 394,
+        "height": 872
+      }
+    ]
+  },
+  "M04-1": {
+    "title": "联系人与备注",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/M04-1-联系人与备注.png",
+        "caption": "1. 联系人与备注：图中红色编号标出对应操作位置。",
+        "width": 394,
+        "height": 872
+      }
+    ]
+  },
+  "M04-2": {
+    "title": "切换点位",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/M04-2-切换点位.png",
+        "caption": "2. 切换点位：图中红色编号标出对应操作位置。",
+        "width": 394,
+        "height": 872
+      }
+    ]
+  },
+  "M04-3": {
+    "title": "提交订单",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/M04-3-提交订单.png",
+        "caption": "3. 提交订单：图中红色编号标出对应操作位置。",
+        "width": 394,
+        "height": 872
+      }
+    ]
+  },
+  "M04-4": {
+    "title": "返回",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/M04-4-返回.png",
+        "caption": "4. 返回：图中红色编号标出对应操作位置。",
+        "width": 394,
+        "height": 872
+      }
+    ]
+  },
+  "M05-1": {
+    "title": "登录与列表",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/M05-1-登录与列表.png",
+        "caption": "1. 登录与列表：图中红色编号标出对应操作位置。",
+        "width": 394,
+        "height": 872
+      }
+    ]
+  },
+  "M05-2": {
+    "title": "状态筛选",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/M05-2-状态筛选.png",
+        "caption": "2. 状态筛选：图中红色编号标出对应操作位置。",
+        "width": 394,
+        "height": 872
+      }
+    ]
+  },
+  "M05-3": {
+    "title": "查看详情 / 取货凭证",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/M05-3-查看详情-取货凭证.png",
+        "caption": "3. 查看详情 / 取货凭证：图中红色编号标出对应操作位置。",
+        "width": 394,
+        "height": 872
+      }
+    ]
+  },
+  "M05-4": {
+    "title": "确认取货",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/M05-4-确认取货.png",
+        "caption": "4. 确认取货：图中红色编号标出对应操作位置。",
+        "width": 394,
+        "height": 872
+      }
+    ]
+  },
+  "M06-1": {
+    "title": "去支付与收银台",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/M06-1-去支付与收银台.png",
+        "caption": "1. 去支付与收银台：图中红色编号标出对应操作位置。",
+        "width": 394,
+        "height": 872
+      }
+    ]
+  },
+  "M06-2": {
+    "title": "取消/支付失败",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/M06-2-取消-支付失败.png",
+        "caption": "2. 取消/支付失败：图中红色编号标出对应操作位置。",
+        "width": 394,
+        "height": 872
+      }
+    ]
+  },
+  "M06-3": {
+    "title": "支付未知与查询",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/M06-3-支付未知与查询.png",
+        "caption": "3. 支付未知与查询：图中红色编号标出对应操作位置。",
+        "width": 394,
+        "height": 872
+      }
+    ]
+  },
+  "M06-4": {
+    "title": "取消与超时",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/M06-4-取消与超时.png",
+        "caption": "4. 取消与超时：图中红色编号标出对应操作位置。",
+        "width": 394,
+        "height": 872
+      }
+    ]
+  },
+  "M06-5": {
+    "title": "支付账单与退款账单",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/M06-5-支付账单与退款账单.png",
+        "caption": "5. 支付账单与退款账单：图中红色编号标出对应操作位置。",
+        "width": 394,
+        "height": 872
+      }
+    ]
+  },
+  "M06-6": {
+    "title": "申请整单退款",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/M06-6-申请整单退款.png",
+        "caption": "6. 申请整单退款：图中红色编号标出对应操作位置。",
+        "width": 394,
+        "height": 872
+      }
+    ]
+  },
+  "M06-7": {
+    "title": "退款进度",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/M06-7-退款进度.png",
+        "caption": "7. 退款进度：图中红色编号标出对应操作位置。",
+        "width": 394,
+        "height": 872
+      }
+    ]
+  },
+  "M06-8": {
+    "title": "取货凭证",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/M06-8-取货凭证.png",
+        "caption": "8. 取货凭证：图中红色编号标出对应操作位置。",
+        "width": 394,
+        "height": 872
+      }
+    ]
+  },
+  "M06-9": {
+    "title": "确认取货",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/M06-9-确认取货.png",
+        "caption": "9. 确认取货：图中红色编号标出对应操作位置。",
+        "width": 394,
+        "height": 872
+      }
+    ]
+  },
+  "M07-1": {
+    "title": "微信授权登录",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/M07-1-微信授权登录.png",
+        "caption": "1. 微信授权登录：图中红色编号标出对应操作位置。",
+        "width": 394,
+        "height": 872
+      }
+    ]
+  },
+  "M07-2": {
+    "title": "手机号授权",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/M07-2-手机号授权.png",
+        "caption": "2. 手机号授权：图中红色编号标出对应操作位置。",
+        "width": 394,
+        "height": 872
+      }
+    ]
+  },
+  "M07-3": {
+    "title": "账单列表",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/M07-3-账单列表.png",
+        "caption": "3. 账单列表：图中红色编号标出对应操作位置。",
+        "width": 394,
+        "height": 872
+      }
+    ]
+  },
+  "M07-4": {
+    "title": "协议阅读与退出",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/M07-4-协议阅读与退出.png",
+        "caption": "4. 协议阅读与退出：图中红色编号标出对应操作位置。",
+        "width": 394,
+        "height": 872
+      }
+    ]
+  },
+  "B01-1": {
+    "title": "登录",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/B01-1-登录.png",
+        "caption": "1. 登录：图中红色编号标出对应操作位置。",
+        "width": 430,
+        "height": 480
+      }
+    ]
+  },
+  "B01-2": {
+    "title": "会话与路由保护",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/B01-2-会话与路由保护.png",
+        "caption": "2. 会话与路由保护：图中红色编号标出对应操作位置。",
+        "width": 430,
+        "height": 480
+      }
+    ]
+  },
+  "B02-1": {
+    "title": "列表筛选",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/B02-1-列表筛选.png",
+        "caption": "1. 列表筛选：图中红色编号标出对应操作位置。",
+        "width": 1005,
+        "height": 1376
+      }
+    ]
+  },
+  "B02-2": {
+    "title": "上传与裁剪",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/B02-2-上传与裁剪.png",
+        "caption": "2. 上传与裁剪：图中红色编号标出对应操作位置。",
+        "width": 1600,
+        "height": 1356
+      }
+    ]
+  },
+  "B02-3": {
+    "title": "新增与编辑",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/B02-3-新增与编辑.png",
+        "caption": "3. 新增与编辑：图中红色编号标出对应操作位置。",
+        "width": 1005,
+        "height": 1376
+      }
+    ]
+  },
+  "B02-4": {
+    "title": "上下架",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/B02-4-上下架.png",
+        "caption": "4. 上下架：图中红色编号标出对应操作位置。",
+        "width": 1005,
+        "height": 1376
+      }
+    ]
+  },
+  "B02-5": {
+    "title": "商品多图排序与保存",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/B02-5-商品多图排序与保存.png",
+        "caption": "5. 商品多图排序与保存：图中红色编号标出对应操作位置。",
+        "width": 1600,
+        "height": 1150
+      }
+    ]
+  },
+  "B02-6": {
+    "title": "组合查询与分页",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/B02-6-组合查询与分页.png",
+        "caption": "6. 组合查询与分页：图中红色编号标出对应操作位置。",
+        "width": 1005,
+        "height": 1376
+      }
+    ]
+  },
+  "B03-1": {
+    "title": "点位与明细",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/B03-1-点位与明细.png",
+        "caption": "1. 点位与明细：图中红色编号标出对应操作位置。",
+        "width": 1385,
+        "height": 1080
+      }
+    ]
+  },
+  "B03-2": {
+    "title": "补货",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/B03-2-补货.png",
+        "caption": "2. 补货：图中红色编号标出对应操作位置。",
+        "width": 1005,
+        "height": 1331
+      }
+    ]
+  },
+  "B03-3": {
+    "title": "校正",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/B03-3-校正.png",
+        "caption": "3. 校正：图中红色编号标出对应操作位置。",
+        "width": 1385,
+        "height": 1080
+      }
+    ]
+  },
+  "B03-4": {
+    "title": "登记短缺",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/B03-4-登记短缺.png",
+        "caption": "4. 登记短缺：图中红色编号标出对应操作位置。",
+        "width": 1385,
+        "height": 1080
+      }
+    ]
+  },
+  "B03-5": {
+    "title": "库存盘亏处理向导",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/B03-5-库存盘亏处理向导.png",
+        "caption": "5. 库存盘亏处理向导：图中红色编号标出对应操作位置。",
+        "width": 1600,
+        "height": 1150
+      }
+    ]
+  },
+  "B03-6": {
+    "title": "组合查询与分页",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/B03-6-组合查询与分页.png",
+        "caption": "6. 组合查询与分页：图中红色编号标出对应操作位置。",
+        "width": 1005,
+        "height": 1331
+      }
+    ]
+  },
+  "B04-1": {
+    "title": "查询与状态详情",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/B04-1-查询与状态详情.png",
+        "caption": "1. 查询与状态详情：图中红色编号标出对应操作位置。",
+        "width": 1005,
+        "height": 1473
+      }
+    ]
+  },
+  "B04-2": {
+    "title": "凭证查询",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/B04-2-凭证查询.png",
+        "caption": "2. 凭证查询：图中红色编号标出对应操作位置。",
+        "width": 1005,
+        "height": 1473
+      }
+    ]
+  },
+  "B04-3": {
+    "title": "确认核销",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/B04-3-确认核销.png",
+        "caption": "3. 确认核销：图中红色编号标出对应操作位置。",
+        "width": 1600,
+        "height": 1680
+      }
+    ]
+  },
+  "B04-4": {
+    "title": "退款审核",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/B04-4-退款审核.png",
+        "caption": "4. 退款审核：图中红色编号标出对应操作位置。",
+        "width": 1385,
+        "height": 1080
+      }
+    ]
+  },
+  "B04-5": {
+    "title": "退款自动结果与异常恢复",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/B04-5-退款自动结果与异常恢复.png",
+        "caption": "5. 退款自动结果与异常恢复：图中红色编号标出对应操作位置。",
+        "width": 1385,
+        "height": 1315
+      }
+    ]
+  },
+  "B04-6": {
+    "title": "运营整单退款",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/B04-6-运营整单退款.png",
+        "caption": "6. 运营整单退款：图中红色编号标出对应操作位置。",
+        "width": 1385,
+        "height": 1315
+      }
+    ]
+  },
+  "B04-7": {
+    "title": "安全关闭未付款订单",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/B04-7-安全关闭未付款订单.png",
+        "caption": "7. 安全关闭未付款订单：图中红色编号标出对应操作位置。",
+        "width": 1385,
+        "height": 1315
+      }
+    ]
+  },
+  "B05-1": {
+    "title": "统计和流水查询",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/B05-1-统计和流水查询.png",
+        "caption": "1. 统计和流水查询：图中红色编号标出对应操作位置。",
+        "width": 1385,
+        "height": 1277
+      }
+    ]
+  },
+  "B05-2": {
+    "title": "流水与导出",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/B05-2-流水与导出.png",
+        "caption": "2. 流水与导出：图中红色编号标出对应操作位置。",
+        "width": 1385,
+        "height": 1277
+      }
+    ]
+  },
+  "B05-3": {
+    "title": "导入微信账单",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/B05-3-导入微信账单.png",
+        "caption": "3. 导入微信账单：图中红色编号标出对应操作位置。",
+        "width": 1385,
+        "height": 2393
+      }
+    ]
+  },
+  "B05-4": {
+    "title": "逐项比对和导出",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/B05-4-逐项比对和导出.png",
+        "caption": "4. 逐项比对和导出：图中红色编号标出对应操作位置。",
+        "width": 1385,
+        "height": 2335
+      }
+    ]
+  },
+  "B06-1": {
+    "title": "新增与编辑",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/B06-1-新增与编辑.png",
+        "caption": "1. 新增与编辑：图中红色编号标出对应操作位置。",
+        "width": 1385,
+        "height": 1080
+      }
+    ]
+  },
+  "B06-2": {
+    "title": "暂停/恢复接单",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/B06-2-暂停-恢复接单.png",
+        "caption": "2. 暂停/恢复接单：图中红色编号标出对应操作位置。",
+        "width": 1385,
+        "height": 1080
+      }
+    ]
+  },
+  "B06-3": {
+    "title": "新点可售闭环",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/B06-3-新点可售闭环.png",
+        "caption": "3. 新点可售闭环：图中红色编号标出对应操作位置。",
+        "width": 1385,
+        "height": 1080
+      }
+    ]
+  },
+  "B06-4": {
+    "title": "组合查询与分页",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/B06-4-组合查询与分页.png",
+        "caption": "4. 组合查询与分页：图中红色编号标出对应操作位置。",
+        "width": 1385,
+        "height": 1080
+      }
+    ]
+  },
+  "B07-1": {
+    "title": "新增账号",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/B07-1-新增账号.png",
+        "caption": "1. 新增账号：图中红色编号标出对应操作位置。",
+        "width": 1005,
+        "height": 1234
+      }
+    ]
+  },
+  "B07-2": {
+    "title": "编辑账号",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/B07-2-编辑账号.png",
+        "caption": "2. 编辑账号：图中红色编号标出对应操作位置。",
+        "width": 1005,
+        "height": 1234
+      }
+    ]
+  },
+  "B07-3": {
+    "title": "停用与启用",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/B07-3-停用与启用.png",
+        "caption": "3. 停用与启用：图中红色编号标出对应操作位置。",
+        "width": 1005,
+        "height": 1234
+      }
+    ]
+  },
+  "B07-4": {
+    "title": "头像、改密与退出",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/B07-4-头像-改密与退出.png",
+        "caption": "4. 头像、改密与退出：图中红色编号标出对应操作位置。",
+        "width": 1005,
+        "height": 1234
+      }
+    ]
+  },
+  "B07-5": {
+    "title": "重置密码",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/B07-5-重置密码.png",
+        "caption": "5. 重置密码：图中红色编号标出对应操作位置。",
+        "width": 1005,
+        "height": 1234
+      }
+    ]
+  },
+  "B07-6": {
+    "title": "组合查询与分页",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/B07-6-组合查询与分页.png",
+        "caption": "6. 组合查询与分页：图中红色编号标出对应操作位置。",
+        "width": 1005,
+        "height": 1234
+      }
+    ]
+  },
+  "B08-1": {
+    "title": "查询角色",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/B08-1-查询角色.png",
+        "caption": "1. 查询角色：图中红色编号标出对应操作位置。",
+        "width": 1005,
+        "height": 1196
+      }
+    ]
+  },
+  "B08-2": {
+    "title": "新增角色",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/B08-2-新增角色.png",
+        "caption": "2. 新增角色：图中红色编号标出对应操作位置。",
+        "width": 1005,
+        "height": 1196
+      }
+    ]
+  },
+  "B08-3": {
+    "title": "修改角色与即时生效",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/B08-3-修改角色与即时生效.png",
+        "caption": "3. 修改角色与即时生效：图中红色编号标出对应操作位置。",
+        "width": 1005,
+        "height": 1196
+      }
+    ]
+  },
+  "B08-4": {
+    "title": "删除角色",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/B08-4-删除角色.png",
+        "caption": "4. 删除角色：图中红色编号标出对应操作位置。",
+        "width": 1005,
+        "height": 1196
+      }
+    ]
+  },
+  "B08-5": {
+    "title": "组合查询与分页",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/B08-5-组合查询与分页.png",
+        "caption": "5. 组合查询与分页：图中红色编号标出对应操作位置。",
+        "width": 1005,
+        "height": 1196
+      }
+    ]
+  },
+  "B09-1": {
+    "title": "筛选操作记录",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/B09-1-筛选操作记录.png",
+        "caption": "1. 筛选操作记录：图中红色编号标出对应操作位置。",
+        "width": 1385,
+        "height": 1140
+      }
+    ]
+  },
+  "B09-2": {
+    "title": "查看前后变化",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/B09-2-查看前后变化.png",
+        "caption": "2. 查看前后变化：图中红色编号标出对应操作位置。",
+        "width": 1385,
+        "height": 1140
+      }
+    ]
+  },
+  "B09-3": {
+    "title": "导出日志",
+    "frames": [
+      {
+        "src": "/docs/interaction-visuals/B09-3-导出日志.png",
+        "caption": "3. 导出日志：图中红色编号标出对应操作位置。",
+        "width": 1385,
+        "height": 1140
+      }
+    ]
+  }
+}

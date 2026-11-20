@@ -1,0 +1,16 @@
+function orderActions(o,compact=false){const admin=account()?.role==='admin',state=D.status(o),attr=§data-id="€{o.id}"§;let items=[];
+ if(state==='待取货')items.push(btn('核销','verify',attr,'primary'));
+ if(admin&&o.refund==='退款审核中')items.push(btn('审核退款','review',attr));
+ if(admin&&['退款中','退款异常'].includes(o.refund))items.push(btn('退款进度','refund-result',attr));
+ if(admin&&o.base==='开放'&&o.payment==='未知')items.push(btn('查询支付','admin-pay-query',attr));
+ if(admin&&o.base==='开放'&&o.payment!=='成功'&&!o.closing)items.push(btn('关闭订单','admin-close',attr));
+ if(admin&&o.payment==='成功'&&o.base==='开放'&&(!o.refund||o.refund==='已驳回')&&(!compact||state==='履约冻结'))items.push(btn('整单退款','admin-refund',attr,'danger'));
+ if(admin&&o.abnormal&&o.abnormalRefund!=='已退回')items.push(btn(o.abnormalRefund==='待退回'?'退回异常款':'退回进度','abnormal-refund',attr));
+ return items.join('');
+}
+function scanDialog(){const o=ui.oid?currentOrder():null;return modalBox('取货核销',§<ol class="step-strip"><li>顾客出示取货码</li><li>扫码枪读取</li><li>核对并交货</li></ol>€{select('scanPoint','当前办理点',d.points.filter(p=>account().role==='admin'||account().points.includes(p.id)).map(p=>[p.id,p.name]),ui.point)}<div class="scan-workspace"><span class="scan-symbol">€{I('scan',34)}</span><b>等待扫码枪扫描</b><p>请扫描顾客小程序的取货二维码。扫码枪发送回车后自动查询订单。</p><form data-scan-form><label class="field"><span>扫码枪输入 / 手动输入取货码</span><input name="scanCode" autocomplete="off" value="€{e(ui.scanValue||'')}" placeholder="请扫码，或输入取货码 / 订单号" aria-label="扫码枪输入或手动输入取货码"></label><button type="submit" class="btn btn-secondary wide">查询订单</button></form><small>扫码枪使用键盘输入模式，结束符设为 Enter。手动输码后也可按回车。</small><div class="scan-feedback" role="status">€{e(ui.scanFeedback||'扫描前请确认光标在输入框内')}</div></div>€{o?§<div class="pickup-review">€{orderPreview(o)}€{orderLines(o)}<p class="mini-note">€{ui.scanReady?'请核对取货点、商品规格和数量。确认后本单不可再次核销。':'当前订单不可交货，请先处理状态提示。'}</p></div>§:''}§,btn('关闭','close-modal')+(ui.scanReady?btn('确认核销并交货','confirm-pickup','','primary'):''));}
+function scheduleRefund(o,abnormal=false){const prefix=abnormal?'abnormal':'refund';o[prefix+'AutoResult']=ui.refundResult||'success';o[prefix+'DueAt']=Date.now()+1800;save();}
+function syncLatest(){const raw=localStorage.getItem(STORE);if(!raw)return;try{const latest=JSON.parse(raw);if(latest.version===4){d=latest;const role=sessionStorage.getItem('haocai-admin-session');if(ui.session&&role)d.role=role;}}catch{}}
+function automaticResults(){syncLatest();let changed=false;for(const o of d.orders){for(const prefix of ['refund','abnormal']){const due=o[prefix+'DueAt'];if(!due||due>Date.now())continue;delete o[prefix+'DueAt'];const result=o[prefix+'AutoResult'];if(result==='processing'){changed=true;continue;}if(prefix==='refund'&&['退款中','退款异常'].includes(o.refund))D.refundResult(d,o.id,result==='success');if(prefix==='abnormal'&&o.abnormalRefund!=='已退回'){const role=d.role;const admin=d.accounts.find(a=>a.active&&a.role==='admin');if(admin){d.role=admin.id;D.resolveAbnormalPayment(d,o.id,result==='success');d.role=role;}}changed=true;}}
+ if(D.expireOrders(d))changed=true;if(changed){D.assertInventory(d);save();render();}
+}

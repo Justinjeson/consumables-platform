@@ -1,0 +1,5 @@
+import {pageMeta} from './meta.js';
+const rules={'FR-CAT-01':'商品选购','FR-CAT-02':'商品详情','FR-CAT-03':'商品维护','FR-CART-01':'购物车结算','FR-ORDER-01':'创建订单','FR-ORDER-02':'用户订单','FR-ORDER-03':'后台订单处理','FR-TRADE-01':'付款与取货','FR-AUTH-01':'微信身份授权','FR-AUTH-02':'后台登录权限','FR-AUTH-03':'后台账号权限','FR-INV-01':'库存维护','FR-REPORT-01':'统计与对账','FR-POINT-01':'取货点维护'};
+const tests=['','身份与切点验收','购买闭环验收','商品变化验收','支付异常验收','取货核销验收','退款处理验收','交易互斥验收','库存与权限验收','统计对账验收','全链路验收'];
+export function humanize(value){return String(value).replace(/FR-[A-Z]+-\d+/g,code=>rules[code]||'业务规则').replace(/(?:PRD-)?\b([MB]\d{2})(?:-(\d{2}))?\b/g,(text,id,step)=>(pageMeta[id]?.title||'页面')+(step?' · 功能 '+Number(step):'')).replace(/\bA(0[1-9]|10)\b/g,(_,n)=>tests[Number(n)]).replace(/(选购|商品详情|购物车|确认订单|我的订单|订单详情|账号与登录|后台登录|商品管理|库存管理|订单管理|统计与对账|取货点设置|账号管理)(?: · |\s+)\1/g,'$1');}
+export function localizeText(root){const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let node;while(node=walker.nextNode()){if(node.parentElement.closest('script,style'))continue;const next=humanize(node.nodeValue);if(next!==node.nodeValue)node.nodeValue=next;}}

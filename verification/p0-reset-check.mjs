@@ -1,0 +1,13 @@
+import { chromium } from 'file:///C:/Users/QHYS0196/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright/index.mjs';
+import assert from 'node:assert/strict';
+const browser=await chromium.launch({headless:true,channel:'msedge'});
+const page=await browser.newPage({viewport:{width:1200,height:900}});
+await page.goto('http://127.0.0.1:4173/',{waitUntil:'networkidle'});
+await page.locator('[data-action=reset]').click();
+await page.waitForTimeout(100);
+const version1=await page.evaluate(()=>JSON.parse(localStorage.getItem('haocai-prototype-v5')).version);
+await page.reload({waitUntil:'networkidle'});
+const version2=await page.evaluate(()=>JSON.parse(localStorage.getItem('haocai-prototype-v5')).version);
+assert.equal(version1,5);assert.equal(version2,5);
+console.log('PASS reset persists P0 data version');
+await browser.close();

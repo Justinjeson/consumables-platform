@@ -1,0 +1,22 @@
+import { chromium } from 'file:///C:/Users/QHYS0196/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright/index.mjs';
+const browser=await chromium.launch({headless:true,channel:'msedge'});
+const page=await browser.newPage({viewport:{width:1440,height:1000}});
+const errors=[],failed=[];
+page.on('console',m=>{if(m.type()==='error')errors.push(m.text())});
+page.on('pageerror',e=>errors.push(e.message));
+page.on('requestfailed',r=>failed.push({url:r.url(),error:r.failure()?.errorText}));
+await page.goto('https://justinjeson.github.io/consumables-platform/?v='+Date.now(),{waitUntil:'networkidle',timeout:60000});
+await page.locator('[data-view=admin]').click();
+if(await page.locator('.login-card').count()){await page.locator('[name=login]').fill('admin');await page.locator('[name=password]').fill('prototype');await page.locator('.login-card button[type=submit]').click();}
+await page.locator('.admin-nav [data-page=B07]').click();
+await page.locator('[data-action=reset-password]').first().click();
+const text=await page.locator('.dialog').innerText();
+const readonly=await page.locator('.reset-password-form input[readonly]').count();
+const confirm=await page.locator('[name=resetPasswordConfirm]').count();
+await page.screenshot({path:'verification/p0-public-reset-password-20261119.png',fullPage:true});
+await page.locator('.dialog [data-action=close-modal]').last().click();
+await page.locator('.admin-nav [data-page=B08]').click();
+const colors=await page.evaluate(()=>({active:getComputedStyle(document.querySelector('.role-list-item.active')).backgroundColor,option:getComputedStyle(document.querySelector('.role-permission-option')).backgroundColor,save:getComputedStyle(document.querySelector('.role-config-actions .btn-primary')).backgroundColor}));
+await page.screenshot({path:'verification/p0-public-role-blue-20261119.png',fullPage:true});
+console.log(JSON.stringify({textOk:text.includes('重置为')&&text.includes('用户账号')&&text.includes('用户名称'),readonly,confirm,colors,errors,failed},null,2));
+await browser.close();

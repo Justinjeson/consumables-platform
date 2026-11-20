@@ -1,0 +1,112 @@
+import { chromium } from 'file:///C:/Users/QHYS0196/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright/index.mjs';
+import assert from 'node:assert/strict';
+
+const base = 'https://justinjeson.github.io/consumables-platform/';
+const docUrl = new URL('docs/耗材交易系统PRD.html', base).href;
+const prototypeUrl = new URL('prototype-export/M01.html', base).href;
+const manifestUrl = new URL('prototype-export/manifest.json', base).href;
+const adminDocUrl = new URL('docs/后台管理端PRD_1029.html', base).href;
+const b10PrototypeUrl = new URL('prototype-export/B10.html', base).href;
+
+const browser = await chromium.launch({ headless: true, channel: 'msedge' });
+const page = await browser.newPage({ viewport: { width: 1512, height: 1000 } });
+const errors = [];
+const failed = [];
+page.on('pageerror', error => errors.push(error.message));
+page.on('console', message => { if (message.type() === 'error') errors.push(message.text()); });
+page.on('requestfailed', request => failed.push(`${request.url()} :: ${request.failure()?.errorText}`));
+
+const response = await page.goto(`${base}?release=20261118-2`, { waitUntil: 'networkidle', timeout: 60000 });
+assert.equal(response.status(), 200);
+assert.match(await page.title(), /汇元包装耗材平台/);
+assert.match(await page.locator('body').innerText(), /元谋农产品交易所/);
+assert.ok(await page.locator('.mini-categories [data-category]').count() <= 9);
+
+await page.evaluate(() => {
+  const key = 'haocai-prototype-v5';
+  const data = JSON.parse(localStorage.getItem(key));
+  const extra = ['缓冲材料', '标签纸', '封箱钉', '托盘', '缠绕膜', '气泡袋', '纸护角', '打包带', '防潮袋', '泡沫箱', '冰袋'];
+  data.categories = [...new Set([...(data.categories || []), ...extra])];
+  localStorage.setItem(key, JSON.stringify(data));
+});
+await page.reload({ waitUntil: 'networkidle' });
+assert.equal(await page.locator('.mini-categories [data-category]').count(), 9, '线上分类区应最多直接展示 9 项');
+assert.equal(await page.locator('[data-action=open-category-picker]').count(), 1, '线上应提供全部分类入口');
+assert.match(await page.getByRole('button', { name: /全部分类/ }).innerText(), /全部分类\s*1[0-9]/);
+await page.locator('[data-action=open-category-picker]').click();
+assert.equal(await page.locator('.category-picker-dialog').count(), 1);
+assert.match(await page.locator('.mini-prd h2').innerText(), /全部分类弹窗/);
+await page.locator('.category-picker-grid [data-action=select-category]').filter({ hasText: '胶带' }).click();
+assert.equal(await page.locator('.category-picker-dialog').count(), 0);
+assert.equal(await page.locator('.mini-categories [aria-selected=true]').innerText(), '胶带');
+console.log('PASS public category folding and picker');
+
+await page.locator('.mini-categories [data-category="全部"]').click();
+await page.locator('[data-action=add][data-id=p1]').click();
+await page.locator('[data-page=M03]').click();
+await page.waitForTimeout(150);
+assert.equal(await page.locator('[data-cart-qty]').count(), 1, '线上购物车数量应可编辑');
+assert.match(await page.locator('.mini-prd').innerText(), /直接点击数字输入框编辑|数量输入框/);
+const cartQty = page.locator('[data-cart-qty]').first();
+await cartQty.fill('3');
+await cartQty.press('Enter');
+await page.waitForTimeout(180);
+assert.equal(await page.locator('[data-cart-qty]').first().inputValue(), '3');
+await page.locator('[data-cart-qty]').first().fill('0');
+await page.locator('[data-cart-qty]').first().press('Enter');
+await page.waitForTimeout(180);
+assert.equal(await page.locator('[data-cart-qty]').first().inputValue(), '3');
+await page.screenshot({ path: 'verification/p0-public-release-20261118.png', fullPage: true });
+console.log('PASS public editable cart quantity and validation');
+
+await page.locator('[data-view=admin]').click();
+await page.locator('[name=login]').fill('admin');
+await page.locator('[name=password]').fill('prototype');
+await page.locator('.login-card button[type=submit]').click();
+await page.waitForTimeout(180);
+await page.locator('.admin-nav [data-page=B02]').click();
+const publicCategoryFilter = page.locator('[data-query=products] [name=category]');
+assert.equal(await publicCategoryFilter.evaluate(el => el.tagName), 'SELECT', '线上商品分类筛选应为普通下拉');
+assert.equal(await page.locator('[data-query=products] [data-tree-field=category]').count(), 0, '线上商品分类筛选不应使用树形控件');
+assert.ok(await publicCategoryFilter.locator('option').allInnerTexts().then(options => options.every(text => !text.includes('└') && !text.startsWith('　'))), '商品分类下拉应为单层');
+await page.locator('.admin-nav [data-page=B10]').click();
+await page.locator('[data-action=dict-edit][data-type=category]').first().click();
+assert.match(await page.locator('.dialog-head').innerText(), /编辑字典：商品分类/);
+assert.equal(await page.locator('[data-dict-detail-parent]').count(), 0, '线上商品分类弹窗不应存在上级分类字段');
+assert.deepEqual(await page.locator('.dict-details-table th').allInnerTexts(), ['序号','字典明细代码','字典明细名称','操作']);
+assert.ok(!(await page.locator('.dialog').innerText()).includes('上级分类'), '线上商品分类弹窗不应出现上级分类');
+assert.ok(!(await page.locator('.admin-prd').innerText()).includes('上级分类'), '线上字典弹窗 PRD 不应出现上级分类');
+await page.screenshot({ path: 'verification/p0-public-dict-single-layer-20261118.png', fullPage: true });
+console.log('PASS public single-layer category filter and dictionary modal');
+
+const adminDoc = await (await fetch(adminDocUrl, { cache: 'no-store' })).text();
+for (const stale of ['上级分类', '分类树', '树形多选']) assert.ok(!adminDoc.includes(stale), `后台 PRD 仍包含旧分类结构：${stale}`);
+console.log('PASS public admin PRD single-layer category');
+const doc = await (await fetch(docUrl, { cache: 'no-store' })).text();
+assert.match(doc, /数量可直接在数字输入框中编辑/);
+assert.match(doc, /分类区最多直接展示 9 个分类/);
+assert.match(doc, /全部分类/);
+for (const stale of ['上级分类', '分类树', '树形多选']) assert.ok(!doc.includes(stale), '完整 PRD 仍包含旧分类结构：' + stale);
+console.log('PASS public complete PRD content');
+
+const prototype = await (await fetch(prototypeUrl, { cache: 'no-store' })).text();
+assert.match(prototype, /分类较多/);
+assert.match(prototype, /全部分类弹窗/);
+const b10Prototype = await (await fetch(b10PrototypeUrl, { cache: 'no-store' })).text();
+assert.match(b10Prototype, /编辑字典：商品分类/);
+assert.ok(!b10Prototype.includes('上级分类'), 'B10 静态原型不应出现上级分类');
+const manifest = await (await fetch(manifestUrl, { cache: 'no-store' })).json();
+const m01 = manifest.modules.find(module => module.id === 'M01');
+const m03 = manifest.modules.find(module => module.id === 'M03');
+assert.ok(m01.states.some(state => state.label === '分类较多'));
+assert.ok(m01.states.some(state => state.label === '全部分类弹窗'));
+assert.ok(m03.states.some(state => state.label === '数量直接编辑'));
+const b02 = manifest.modules.find(module => module.id === 'B02');
+assert.ok(b02.states.some(state => state.label === '商品分类筛选'));
+assert.ok(!b02.states.some(state => String(state.label).includes('分类树')));
+console.log('PASS public static prototype states');
+
+assert.deepEqual(errors, []);
+assert.deepEqual(failed, []);
+console.log('PASS public release has no browser errors or failed requests');
+await browser.close();
