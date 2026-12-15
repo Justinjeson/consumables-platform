@@ -3,7 +3,7 @@ import * as A from './access.js';
 import {businessId,nextOrderId,nextPickupCode,nextProductCode,uuid} from './identifiers.js';
 // Local prototype only. Money is stored as integer fen; no network payment calls.
 export const fresh = () => {
- const d={version:4,seq:101,pickupCodeSeq:0,user:true,boundPhone:'13800000000',policyConsent:{version:'2026-10-15',at:Date.parse('2026-10-15T00:00:00+08:00')},role:'admin',point:'A',cart:[],orders:[],events:[],bills:[],categories:['包装箱','泡沫箱','冰袋','胶带','标签'],points:[{id:'A',name:'元谋农产品交易所',address:'科创园 A 座一层 · 服务中心',hours:'08:30–18:00',phone:'021-55501001',open:true},{id:'B',name:'科创园二号取货点',address:'科创园 B 座一层 · 仓储服务站',hours:'09:00–17:30',phone:'021-55501002',open:true}],accounts:[{id:'admin',name:'运营管理员',login:'admin',role:'admin',active:true,createdAt:Date.parse('2026-10-15T10:00:00+08:00')},{id:'staff',name:'一号点取货员',login:'pickup',role:'staff',active:true,createdAt:Date.parse('2026-10-15T10:30:00+08:00')}],products:[
+ const d={version:4,seq:101,pickupCodeSeq:0,user:true,boundPhone:'13800000000',policyConsent:{version:'2026-10-15',at:Date.parse('2026-10-15T00:00:00+08:00')},role:'admin',point:'A',cart:[],orders:[],events:[],bills:[],categories:['包装箱','泡沫箱','冰袋','胶带','标签'],points:[{id:'A',name:'元谋一号取货点',address:'元谋农产品交易所',hours:'08:30–18:00',phone:'021-55501001',open:true},{id:'B',name:'科创园二号取货点',address:'科创园 B 座一层 · 仓储服务站',hours:'09:00–17:30',phone:'021-55501002',open:true}],accounts:[{id:'admin',name:'运营管理员',login:'admin',role:'admin',active:true,createdAt:Date.parse('2026-10-15T10:00:00+08:00')},{id:'staff',name:'一号点取货员',login:'pickup',role:'staff',active:true,createdAt:Date.parse('2026-10-15T10:30:00+08:00')}],products:[
  {id:'p1',code:'SP0000001',name:'五层加厚纸箱',spec:'400 × 300 × 300 mm',unit:'个',category:'包装箱',price:680,art:'box',color:'#c69b6c',on:true,version:1},
  {id:'p2',code:'SP0000002',name:'冷链保温泡沫箱',spec:'15 L · 箱体厚度 30 mm',unit:'个',category:'泡沫箱',price:1890,art:'foam',color:'#d2dce0',on:true,version:1},
  {id:'p3',code:'SP0000003',name:'蓄冷冰袋',spec:'500 g · 注水型',unit:'袋',category:'冰袋',price:240,art:'ice',color:'#a8cbdc',on:true,version:1},
@@ -163,6 +163,8 @@ function _resolvePayment(d,id,result){
  log(d,o,'原支付仍在确认中，禁止重复支付或释放占用');return o;
 }
 
+export function resolvePayment(d,id,result){return A.transaction(d,{module:'订单管理',action:'支付结果更新',permission:'B04.pickup',by:undefined,source:'管理后台',object:id||'新增',point:id?order(d,id).point:null},()=>_resolvePayment(d,id,result));}
+
 export function createOrder(d,values){return A.transaction(d,{module:'订单管理',action:'创建订单',permission:null,by:'demo-user',source:'小程序',object:values.point,point:undefined},()=>_createOrder(d,values));}
 // One checkout = one order with multiple lines. This repairs legacy client-side split drafts only.
 export function mergeSameCheckoutOrders(d,{userId='demo-user',windowMs=120000}={}){
@@ -188,6 +190,34 @@ export function mergeSameCheckoutOrders(d,{userId='demo-user',windowMs=120000}={
  return merged;
 }
 
+export function invalidOrderItems(d,o){
+ const productById=new Map(d.products.map(p=>[p.id,p]));
+ return o.items.flatMap(item=>{
+  const p=productById.get(item.id);
+  if(!p)return [{id:item.id,name:item.name,reason:'商品不存在'}];
+  if(!p.on)return [{id:item.id,name:p.name,reason:'商品已下架'}];
+  const s=stock(d,o.point,item.id);
+  const free=s.physical-s.reserved+(o.holds?item.qty:0);
+  if(free<=0)return [{id:item.id,name:p.name,reason:'商品已售罄'}];
+  return [];
+ });
+}
+export function cancelInvalidOrder(d,id){
+ return A.transaction(d,{module:'订单管理',action:'失效取消订单',permission:null,by:'system',source:'支付前校验',object:id||'新增',point:id?order(d,id).point:null},()=>{
+  const o=order(d,id);const invalid=invalidOrderItems(d,o);
+  if(!invalid.length)return {o,invalid};
+  if(o.base!=='开放'||o.payment!=='未支付')fail('当前订单不可取消');
+  o.base='已取消';o.cancelledAt=Date.now();o.closeReason='商品已下架或售罄，订单已取消';o.cancelledBy='system';o.closing=false;
+  const existing=new Map((d.cart||[]).map(x=>[x.id,x]));
+  for(const item of o.items){
+   const found=existing.get(item.id);
+   if(found){found.qty=(found.qty||0)+item.qty;found.selected=true;}
+   else d.cart.push({id:item.id,qty:item.qty,version:item.version,selected:true});
+  }
+  release(d,o);log(d,o,'商品已下架或售罄，订单取消，商品退回购物车');
+  return {o,invalid};
+ });
+}
 export function pay(d,id){return A.transaction(d,{module:'订单管理',action:'支付结果更新',permission:null,by:'system',source:'支付回调',object:id||'新增',point:undefined},()=>_pay(d,id));}
 
 export function cancel(d,id){if(!d.user||order(d,id).user!=='demo-user')fail('只能取消自己的订单');return A.transaction(d,{module:'订单管理',action:'取消订单',permission:null,by:'demo-user',source:'小程序',object:id||'新增',point:undefined},()=>_cancel(d,id));}
@@ -203,7 +233,7 @@ export function review(d,id,approve,reason){return A.transaction(d,{module:'订�
 export function refundResult(d,id,success){return A.transaction(d,{module:'订单管理',action:'退款结果更新',permission:null,by:'system',source:'支付回调',object:id||'新增',point:undefined},()=>_refundResult(d,id,success));}
 
 export function changeStock(d,point,id,mode,qty,reason,version){return A.transaction(d,{module:'库存管理',action:({add:'入库',short:'登记盘亏',correct:'复盘校正'})[mode],permission:'B03.'+mode,by:undefined,source:'管理后台',object:id||'新增',point:point},()=>_changeStock(d,point,id,mode,qty,reason,version));}
-export function importStock(d,point,rows){return A.transaction(d,{module:'库存管理',action:'导入入库',permission:'B03.add',by:undefined,source:'管理后台',object:(rows?.length||0)+' 条',point},()=>{if(!Array.isArray(rows)||!rows.length)fail('请先选择入库文件');const seen=new Set();for(const [index,row] of rows.entries()){const code=String(row.code||'').trim().toUpperCase(),qty=Number(row.qty);if(!/^SP\d{7}$/.test(code))fail(`第 ${index+1} 行商品编码格式不正确`);if(seen.has(code))fail(`第 ${index+1} 行商品编码重复`);seen.add(code);const p=d.products.find(p=>String(p.code||'').toUpperCase()===code);if(!p)fail(`第 ${index+1} 行商品编码不存在`);if(!Number.isSafeInteger(qty)||qty<1||qty>1000000)fail(`第 ${index+1} 行入库数量须为 1–1,000,000 的整数`);const s=stock(d,point,p.id);s.physical+=qty;s.version++;log(d,null,`批量入库 ${code} / ${p.name} +${qty}`);}return rows.length;});}
+export function importStock(d,point,rows){return A.transaction(d,{module:'库存管理',action:'导入入库',permission:'B03.import',by:undefined,source:'管理后台',object:(rows?.length||0)+' 条',point},()=>{if(!Array.isArray(rows)||!rows.length)fail('请先选择入库文件');const seen=new Set();for(const [index,row] of rows.entries()){const code=String(row.code||'').trim().toUpperCase(),qty=Number(row.qty);if(!/^SP\d{7}$/.test(code))fail(`第 ${index+1} 行商品编码格式不正确`);if(seen.has(code))fail(`第 ${index+1} 行商品编码重复`);seen.add(code);const p=d.products.find(p=>String(p.code||'').toUpperCase()===code);if(!p)fail(`第 ${index+1} 行商品编码不存在`);if(!Number.isSafeInteger(qty)||qty<1||qty>1000000)fail(`第 ${index+1} 行入库数量须为 1–1,000,000 的整数`);const s=stock(d,point,p.id);s.physical+=qty;s.version++;log(d,null,`批量入库 ${code} / ${p.name} +${qty}`);}return rows.length;});}
 
 export function toggleProduct(d,id){return A.transaction(d,{module:'商品管理',action:'变更上下架',permission:'B02.toggle',by:undefined,source:'管理后台',object:id||'新增',point:undefined},()=>_toggleProduct(d,id));}
 
@@ -219,7 +249,6 @@ export function changePassword(d,oldPassword,newPassword,confirmPassword){return
 
 export function requestClose(d,id){return A.transaction(d,{module:'订单管理',action:'关闭订单',permission:'B04.close',by:undefined,source:'管理后台',object:id||'新增',point:id?order(d,id).point:null},()=>_requestClose(d,id));}
 
-export function resolvePayment(d,id,result){return A.transaction(d,{module:'订单管理',action:'查询支付结果',permission:'B04.query',by:undefined,source:'管理后台',object:id||'新增',point:id?order(d,id).point:null},()=>_resolvePayment(d,id,result));}
 
 export function saveRole(d,id,values){return A.transaction(d,{module:'角色管理',action:id?'修改角色':'新增角色',object:id||values.name,permission:id?'B08.update':'B08.create'},()=>A.saveRole(d,id,values));}
 export function deleteRole(d,id){return A.transaction(d,{module:'角色管理',action:'删除角色',object:id,permission:'B08.delete'},()=>A.deleteRole(d,id));}

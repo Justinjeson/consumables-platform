@@ -11,7 +11,7 @@ export function stateLabels(o){return [...new Set([D.status(o),...orderFilters.f
 // Add only absent review cases. Existing user-created orders and catalog are retained.
 export function addStateExamples(d){
  const result={added:0,skipped:[]},role=d.role,user=d.user;
- const admin=d.accounts.find(a=>a.active&&['B04.pickup','B04.review','B04.close','B04.query'].every(k=>roleOf(d,a)?.permissions.includes(k)));
+ const admin=d.accounts.find(a=>a.active&&['B04.pickup','B04.review','B04.close',].every(k=>roleOf(d,a)?.permissions.includes(k)));
  if(!admin)throw new Error('需要启用的管理员账号');
  d.role=admin.id;d.user=true;
  try{

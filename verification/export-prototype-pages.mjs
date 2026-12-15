@@ -231,6 +231,62 @@ const minusButton = page.locator('[data-action=qty][data-delta="-1"][data-id=p2]
 if (await minusButton.count()) await minusButton.first().click(); else await page.locator('[data-action=qty][data-delta="-1"]').first().click();
 await settle();
 await elementShot('M03-remove-confirm', page.locator('.dialog'), '移除商品确认', '数量减到 0 时二次确认移除。');
+// normal cart state: two available products
+await page.evaluate(() => {
+  const key='haocai-prototype-v5';
+  const data=JSON.parse(localStorage.getItem(key));
+  const p1=data.products.find(p=>p.id==='p1'),p2=data.products.find(p=>p.id==='p2');
+  p1.on=true;p2.on=true;
+  data.stock['A:p1'].reserved=0;data.stock['A:p2'].reserved=0;
+  data.cart=[{id:'p1',qty:1,version:p1.version,selected:true},{id:'p2',qty:1,version:p2.version,selected:true}];
+  localStorage.setItem(key,JSON.stringify(data));
+});
+await page.reload({waitUntil:'networkidle'});
+await page.locator('[data-page=M03]').click();
+await settle();
+await elementShot('M03-normal', page.locator('.phone-shell'), '正常可结算', '全部商品有库存且已上架，商品行无失效提示，结算按钮可用并显示已选件数。');
+// insufficient stock state: one item available less than cart quantity
+await page.evaluate(() => {
+  const key='haocai-prototype-v5';
+  const data=JSON.parse(localStorage.getItem(key));
+  const p1=data.products.find(p=>p.id==='p1'),p2=data.products.find(p=>p.id==='p2');
+  p1.on=true;p2.on=true;
+  const s1=data.stock['A:p1'],s2=data.stock['A:p2'];
+  s2.reserved=0;s1.reserved=Math.max(0,s1.physical-1);
+  data.cart=[{id:'p1',qty:2,version:p1.version,selected:true},{id:'p2',qty:1,version:p2.version,selected:true}];
+  localStorage.setItem(key,JSON.stringify(data));
+});
+await page.reload({waitUntil:'networkidle'});
+await page.locator('[data-page=M03]').click();
+await settle();
+await elementShot('M03-insufficient', page.locator('.phone-shell'), '库存不足', '商品行显示“库存不足，当前仅剩 1 个”；该商品仍可编辑数量，其他可结算商品可继续勾选。');
+// invalid cart state: one on-sale item + one delisted item
+await page.evaluate(() => {
+  const key = 'haocai-prototype-v5';
+  const data = JSON.parse(localStorage.getItem(key));
+  data.products.find(p=>p.id==='p1').on=false;
+  data.cart=[{id:'p1',qty:1,version:data.products.find(p=>p.id==='p1').version,selected:true},{id:'p2',qty:1,version:data.products.find(p=>p.id==='p2').version,selected:true}];
+  localStorage.setItem(key,JSON.stringify(data));
+});
+await page.reload({waitUntil:'networkidle'});
+await page.locator('[data-page=M03]').click();
+await settle();
+await elementShot('M03-invalid', page.locator('.phone-shell'), '含下架商品', '商品行显示“已下架”，勾选框禁用，仅支持删除。');
+// sold out cart state: one on-sale item + one zero-stock item
+await page.evaluate(() => {
+  const key='haocai-prototype-v5';
+  const data=JSON.parse(localStorage.getItem(key));
+  const p1=data.products.find(p=>p.id==='p1'),p3=data.products.find(p=>p.id==='p3');
+  p1.on=true;p3.on=true;
+  data.stock['A:p1'].reserved=0;
+  const s3=data.stock['A:p3'];s3.reserved=Math.max(0,s3.physical);
+  data.cart=[{id:'p3',qty:1,version:p3.version,selected:true},{id:'p1',qty:1,version:p1.version,selected:true}];
+  localStorage.setItem(key,JSON.stringify(data));
+});
+await page.reload({waitUntil:'networkidle'});
+await page.locator('[data-page=M03]').click();
+await settle();
+await elementShot('M03-soldout', page.locator('.phone-shell'), '已售罄', '库存为 0 的商品显示“已售罄”，勾选框禁用，数量不可调整，仅支持删除。');
 await page.evaluate(() => {
   const key = 'haocai-prototype-v5';
   const data = JSON.parse(localStorage.getItem(key));
@@ -243,6 +299,10 @@ await settle();
 await elementShot('M03-empty', page.locator('.phone-shell'), '空购物车', '移除全部商品后的空状态和去选购入口。');
 finish();
 
+// reset state between modules after M03 invalid-state fixtures
+await page.evaluate(() => { localStorage.removeItem('haocai-prototype-v5'); sessionStorage.clear(); });
+await page.reload({waitUntil:'networkidle'});
+await settle();
 begin('M04', '用户小程序', '确认订单', 'M04', '核对取货点、商品清单、联系人、电话和应付金额。', [
   '联系人为空：请填写联系人',
   '联系电话为空：请填写联系电话',
@@ -261,6 +321,16 @@ await page.locator('[name=phone]').fill('123');
 await page.locator('[data-action=submit-order]').click();
 await settle();
 await elementShot('M04-validation', page.locator('.phone-shell'), '字段级校验', '手机号格式错误时在字段下方提示并阻断提交。');
+// invalid checkout state: keep submitted items but delist one after entering checkout
+await page.evaluate(() => {
+  const key='haocai-prototype-v5';
+  const data=JSON.parse(localStorage.getItem(key));
+  data.products.find(p=>p.id==='p1').on=false;
+  localStorage.setItem(key,JSON.stringify(data));
+});
+await page.goto(BASE+'#M04',{waitUntil:'networkidle'});
+await settle();
+await elementShot('M04-invalid', page.locator('.phone-shell'), '含下架商品', '确认订单页显示“以下商品暂不可结算”、失效商品原因、“返回购物车调整”，提交按钮禁用并显示“订单商品已失效”。');
 finish();
 
 begin('M05', '用户小程序', '我的订单', 'M05', '按全部、待支付、待取货、已完成、已取消查看本人订单。', [
@@ -279,11 +349,10 @@ await settle();
 await fullShot('M05-cancelled', '已取消订单', '仅小程序展示的已取消页签、灰色状态与超时取消原因。');
 finish();
 
-begin('M06', '用户小程序', '订单详情', 'M06', '查看订单状态、商品明细、取货凭证、支付结果和订单记录。', [
-  '支付弹窗打开时右侧 PRD 切换为微信支付弹窗说明',
-  '当前阶段先跑通微信支付链路，暂不扩展其他支付方式',
-  '支付成功：请到订单指定取货点领取',
-  '支付失败：微信支付未完成，请稍后重试',
+begin('M06', '用户小程序', '订单详情', 'M06', '查看订单状态、商品明细、取货凭证和订单记录。', [
+  '原型阶段不对接微信支付',
+  '点击去支付后直接判定支付成功',
+  '支付成功后订单立即进入待取货并展示取货凭证',
   '确认取货：请在收到本单全部商品并核对无误后确认',
   '当前订单不能确认取货时阻断操作',
   '订单记录仅展示订单编号、创建时间、付款时间和核销/确认收货时间',
@@ -316,12 +385,8 @@ const unpaidRow = page.locator('.mini-order').filter({ hasText: '待支付' }).f
 await unpaidRow.locator('[data-action=order]').click();
 await settle();
 await page.locator('[data-action=pay]').click();
-await settle();
-await fullShot('M06-payment', '微信支付弹窗', '收银台弹窗，以及右侧同步切换的支付弹窗 PRD。');
-await page.locator('[data-action=pay-confirm]').click();
 await settle(200);
-await fullShot('M06-pay-result', '支付成功结果', '支付成功弹窗，以及右侧同步切换的支付结果 PRD。');
-await closeModal();
+await fullShot('M06-payment', '支付成功直接进入待取货', '点击去支付后直接完成支付，订单立即进入待取货并展示取货凭证。');
 await page.locator('.wechat-left [data-action=back]').click();
 await settle();
 finish();
@@ -519,22 +584,19 @@ if (await toggleAccount.count()) {
 }
 finish();
 
-begin('B08', '管理后台', '角色权限', 'B08', '在角色列表中选择角色，并在右侧按模块配置权限。', [
+begin('B08', '管理后台', '角色权限', 'B08', '在角色列表中查看角色与关联账号，通过新增或编辑弹窗维护角色资料和权限。', [
   '角色重复：角色名称已存在',
   '不能授予超出本人权限',
   '至少选择一个有效权限',
   '最后管理员保护：至少保留一个能够管理账号和角色的账号'
 ]);
 await navAdmin('B08');
-await fullShot('B08-main', '角色权限主界面', '左侧角色列表、右侧当前角色权限配置、全选、清空和保存。');
-// 编辑角色入口已按业务要求移除，仅保留新增角色截图。
-await settle();
-await fullShot('B08-edit', '编辑角色资料', '维护角色名称和角色描述，权限仍在页面右侧配置。 右侧同步展示弹窗 PRD。');
-await closeModal();
+await fullShot('B08-main', '角色权限主界面', '角色列表、关联账号数、权限数量，以及全选、清空、保存操作。');
 await page.locator('[data-action=new-role]').first().click();
 await settle();
-await fullShot('B08-new', '新增角色', '新建角色名称和角色描述，再在页面右侧配置权限。 右侧同步展示弹窗 PRD。');
+await fullShot('B08-new', '新增角色', '填写角色名称和描述，按订单、商品、库存、账号、角色、字典顺序配置权限；右侧同步展示弹窗 PRD。');
 await closeModal();
+
 finish();
 
 begin('B10', '管理后台', '字典维护', 'B10', '统一维护商品分类、商品规格和销售单位。', [

@@ -1,10 +1,10 @@
 import os, zipfile
 from pathlib import Path
 src = Path(r'C:\Users\QHYS0196\Documents\ChatGPT\耗材管理交易平台')
-dst = Path(r'C:\Users\QHYS0196\Desktop\汇元包装耗材平台_最终版_20261119.zip')
+dst = Path(r'C:\Users\QHYS0196\Desktop\汇元包装耗材平台_最终版_20261120.zip')
 tmp = dst.with_name(dst.name + '.tmp')
-exclude_dirs = {'.git', 'node_modules', 'dist-demo', 'edge-profile'}
-exclude_names = {'001', '{for(const'}
+exclude_dirs = {'.git', 'node_modules', 'dist-demo', 'edge-profile', 'output'}
+exclude_names = {'001', '{for(const', '$null'}
 if tmp.exists():
     tmp.unlink()
 files = []

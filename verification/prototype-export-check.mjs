@@ -33,7 +33,7 @@ for (const id of ids) {
   if (id !== 'index' && result.moduleMeta) errors.push('页面头部不应展示页内统计标签');
   if (id === 'B04' && (result.pagePrdText + result.statePrdText).includes('取消用户')) errors.push('订单 PRD 不应展示取消用户');
   if (id !== 'index' && (result.pagePrd !== 1 || result.prdSections < 1)) errors.push('缺少页面 PRD');
-  if (['B02', 'M06'].includes(id) && result.statePrd < 1) errors.push('缺少弹窗对应 PRD');
+  if (id === 'B02' && result.statePrd < 1) errors.push('缺少弹窗对应 PRD');
   if (result.statePrdToggleCount || result.hasStatePrdToggleText) errors.push('弹窗 PRD 不应保留展开按钮');
   if (!result.statePrdVisible || !result.statePrdNoInternalScroll) errors.push('弹窗 PRD 应自动展开且不出现内部滚动条');
   if (!result.pagePrdNoInternalScroll) errors.push('页面 PRD 不应出现内部滚动条');

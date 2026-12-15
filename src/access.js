@@ -1,19 +1,19 @@
 import {uuid} from './identifiers.js';
 export const menus = [
- {id:'B04',name:'订单管理',actions:{pickup:'核销交货',review:'审核退款',refund:'发起整单退款',close:'关闭未付款订单',query:'查询支付结果'}},
- {id:'B02',name:'商品管理',actions:{create:'新增',update:'修改',toggle:'上架 / 下架'}},
- {id:'B03',name:'库存管理',actions:{add:'入库',short:'登记盘亏',correct:'复盘校正'}},
+ {id:'B04',name:'订单管理',actions:{pickup:'核销交货',review:'审核退款',refund:'发起整单退款',close:'关闭未付款订单'}},
+ {id:'B02',name:'商品管理',actions:{create:'新增',import:'导入',update:'修改',toggle:'上架 / 下架'}},
+ {id:'B03',name:'库存管理',actions:{add:'新增入库',import:'导入入库',short:'登记盘亏',correct:'复盘校正'}},
  {id:'B05',name:'统计与对账',actions:{import:'导入账单',export:'导出'}},
  {id:'B06',name:'取货点设置',actions:{create:'新增',update:'修改',toggle:'开启 / 暂停接单'}},
  {id:'B07',name:'账号管理',actions:{create:'新增',update:'修改',toggle:'启用 / 停用',password:'重置密码'}},
- {id:'B08',name:'角色管理',actions:{create:'新增',update:'修改',delete:'删除'}},
+ {id:'B08',name:'角色管理',actions:{view:'查看',create:'新增',update:'修改'}},
  {id:'B09',name:'操作日志',actions:{export:'导出'}},
  {id:'B10',name:'字典维护',actions:{create:'新增',update:'修改',delete:'删除'}}
 ];
 export const allPermissions=menus.flatMap(m=>[m.id,...Object.keys(m.actions).map(k=>m.id+'.'+k)]);
 export function migrateAccess(d){
  if(!d.roles)d.roles=[{id:'admin',name:'运营管理员',description:'负责日常运营与权限配置',permissions:[...allPermissions],version:1},{id:'staff',name:'取货员',description:'查看授权点位订单并核销交货',permissions:['B04','B04.pickup'],version:1}];
- const adminRole=d.roles.find(r=>r.id==='admin');if(adminRole)for(const permission of ['B10','B10.create','B10.update','B10.delete'])if(!adminRole.permissions.includes(permission))adminRole.permissions.push(permission);
+ const adminRole=d.roles.find(r=>r.id==='admin');if(adminRole)for(const permission of ['B08.view','B10','B10.create','B10.update','B10.delete'])if(!adminRole.permissions.includes(permission))adminRole.permissions.push(permission);
  d.auditLogs||=[];
  for(const a of d.accounts){a.roleId||=a.role||'staff';a.version||=1;delete a.dataScope;delete a.points;}
 }
